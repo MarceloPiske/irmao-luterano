@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Artigo - Irmão Luterano</title>
+    <link rel="stylesheet" href="root.css">
+    <link rel="stylesheet" href="features/blog/blog.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+</head>
+<body>
+    <header id="main-header">
+        <div class="container header-content">
+            <a href="index.html" class="logo">Irmão Luterano</a>
+            <nav class="main-nav">
+                <button class="menu-toggle" aria-label="Toggle menu">
+                    <span class="material-icons">menu</span>
+                </button>
+                <ul class="nav-links">
+                    <li><a href="index.html">Início</a></li>
+                    <li><a href="forum.html">Fórum</a></li>
+                    <li><a href="materiais.html">Materiais</a></li>
+                    <li><a href="#sobre">Sobre</a></li>
+                </ul>
+            </nav>
+            <div class="user-area">
+                <div class="user-logged-out">
+                    <button class="btn-secondary" data-auth="login">Entrar</button>
+                    <button class="btn-primary" data-auth="signup">Cadastre-se</button>
+                </div>
+                <div class="user-logged-in" style="display: none;">
+                    <button class="notification-bell">
+                        <span class="material-icons">notifications</span>
+                        <span class="notification-indicator" style="display: none;"></span>
+                    </button>
+                    <button class="user-profile">
+                        <img src="" alt="Foto de perfil" class="user-avatar">
+                        <span class="user-name"></span>
+                    </button>
+                    <div class="user-dropdown">
+                        <a href="perfil.html">Meu Perfil</a>
+                        <a href="admin.html" id="admin-link" style="display: none;">Admin</a>
+                        <button data-auth="logout">Sair</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <article class="article-page">
+            <div class="container">
+                <div class="loading-spinner" id="article-loading"></div>
+                <div id="article-content" style="display: none;">
+                    <header class="article-header">
+                        <h1 id="article-title"></h1>
+                        <div class="article-meta">
+                            <span id="article-author"></span>
+                            <span>•</span>
+                            <span id="article-date"></span>
+                             <span>•</span>
+                            <span id="reading-time"></span>
+                        </div>
+                        <div class="article-toolbar">
+                             <button id="focus-mode-btn">Modo Foco</button>
+                        </div>
+                    </header>
+                    <img id="article-image" alt="" style="display: none;">
+                    <div id="article-body" class="article-body"></div>
+                </div>
+            </div>
+        </article>
+
+        <section class="comments-section">
+            <div class="container">
+                <h2>Comentários</h2>
+                <form id="comment-form" class="comment-form" style="display: none;">
+                    <textarea id="comment-text" placeholder="Adicione um comentário..." rows="4" required></textarea>
+                    <button type="submit" class="btn-primary">Enviar Comentário</button>
+                </form>
+                <div id="login-prompt" style="display: none;">
+                    <p>Você precisa estar logado para comentar.</p>
+                    <button class="btn-primary" data-auth="login">Entrar</button>
+                </div>
+                <div id="comments-list" class="comments-list"></div>
+            </div>
+        </section>
+    </main>
+
+    <footer id="main-footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Irmão Luterano</h3>
+                    <p>Construindo comunidade através da fé</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Links Úteis</h4>
+                    <ul>
+                        <li><a href="#sobre">Sobre</a></li>
+                        <li><a href="#contato">Contato</a></li>
+                        <li><a href="#privacidade">Política de Privacidade</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Redes Sociais</h4>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook">Facebook</a>
+                        <a href="#" aria-label="Instagram">Instagram</a>
+                        <a href="#" aria-label="YouTube">YouTube</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Irmão Luterano. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <div id="auth-modal" class="modal">
+        <div class="modal-content">
+            <button class="modal-close">&times;</button>
+            <div class="auth-tabs">
+                <button class="auth-tab active" data-tab="login">Login</button>
+                <button class="auth-tab" data-tab="signup">Cadastro</button>
+            </div>
+            <div class="auth-form-container">
+                <form id="login-form" class="auth-form active">
+                    <h2>Entrar</h2>
+                    <div class="form-group">
+                        <label for="login-email">E-mail</label>
+                        <input type="email" id="login-email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="login-password">Senha</label>
+                        <input type="password" id="login-password" required>
+                    </div>
+                    <div class="form-error" id="login-error"></div>
+                    <button type="submit" class="btn-primary">Entrar</button>
+                    <div class="social-login-divider">
+                        <span>ou</span>
+                    </div>
+                    <button type="button" class="btn-social-google" data-auth="google">
+                        <img src="/images/google-icon.png" alt="Google icon">
+                        Entrar com Google
+                    </button>
+                </form>
+                <form id="signup-form" class="auth-form">
+                    <h2>Criar Conta</h2>
+                    <div class="form-group">
+                        <label for="signup-name">Nome</label>
+                        <input type="text" id="signup-name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="signup-email">E-mail</label>
+                        <input type="email" id="signup-email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="signup-password">Senha</label>
+                        <input type="password" id="signup-password" required minlength="6">
+                    </div>
+                    <div class="form-error" id="signup-error"></div>
+                    <button type="submit" class="btn-primary">Cadastrar</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <script type="module" src="main.js"></script>
+    <script type="module" src="features/blog/artigo.js"></script>
+</body>
+</html>

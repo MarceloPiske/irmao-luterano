@@ -1,0 +1,119 @@
+/* Topic Page Styles */
+.topic-page {
+    padding: 2rem 0;
+}
+
+.topic-original-post {
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    padding: 2rem;
+    background: var(--bg-secondary);
+    margin-bottom: 2rem;
+}
+
+.post-header h1 {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+}
+
+.post-meta {
+    color: var(--text-light);
+    font-size: 0.95rem;
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 2rem;
+}
+
+.post-body {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    white-space: pre-wrap;
+}
+
+/* Replies Section */
+.replies-section {
+    border-top: 1px solid var(--border-color);
+}
+
+.reply-form {
+    margin-bottom: 3rem;
+}
+
+.reply-form textarea {
+    width: 100%;
+    padding: 1rem;
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 1rem;
+    resize: vertical;
+    margin-bottom: 1rem;
+}
+
+.replies-list {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.reply {
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 2rem;
+    padding-bottom: 2rem;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.reply:last-child {
+    border-bottom: none;
+}
+
+.reply-avatar {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    object-fit: cover;
+    flex-shrink: 0;
+}
+
+.reply-content {
+    flex: 1;
+}
+
+.reply-header {
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 0.5rem;
+}
+
+.reply-author {
+    font-weight: 600;
+}
+
+.reply-date {
+    color: var(--text-light);
+    font-size: 0.9rem;
+}
+
+.reply-text {
+    color: var(--text-color);
+    line-height: 1.6;
+    white-space: pre-wrap;
+}
+
+.no-replies {
+    text-align: center;
+    color: var(--text-light);
+    padding: 2rem;
+}
+
+#login-prompt-reply {
+    text-align: center;
+    padding: 2rem;
+    background: var(--bg-secondary);
+    border-radius: 8px;
+    margin-bottom: 2rem;
+}
+
+#login-prompt-reply p {
+    margin-bottom: 1rem;
+}

@@ -1,461 +1,184 @@
-<html lang="pt-br">
+<!DOCTYPE html>
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>O Irmão Luterano - Servindo a Igreja com doutrina pura e recursos edificantes</title>
-    <link rel="stylesheet" href="styles.css">
+    <title>Irmão Luterano - Portal da Comunidade</title>
+    <link rel="stylesheet" href="root.css">
+    <link rel="stylesheet" href="features/home/home.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    <script src="https://kit.fontawesome.com/3b1d3114bb.js" crossorigin="anonymous"></script>
-    <script type="importmap">
-        {
-            "imports": {
-                "firebase/app": "https://www.gstatic.com/firebasejs/10.1.0/firebase-app.js",
-                "firebase/firestore": "https://www.gstatic.com/firebasejs/10.1.0/firebase-firestore.js",
-                "firebase/storage": "https://www.gstatic.com/firebasejs/10.1.0/firebase-storage.js",
-                "firebase/auth": "https://www.gstatic.com/firebasejs/10.1.0/firebase-auth.js"
-            }
-        }
-    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
 </head>
 <body>
-    <header>
-        <div class="container">
-            <div class="logo">
-                <img src="logo_luther_rose.png" alt="Rosa de Lutero" class="luther-rose">
-                <h1>O Irmão Luterano</h1>
-            </div>
-            <nav>
-                <button id="menu-toggle" aria-label="Abrir Menu">
-                    <i class="fas fa-bars"></i>
+    <header id="main-header">
+        <div class="container header-content">
+            <a href="index.html" class="logo">Irmão Luterano</a>
+            <nav class="main-nav">
+                <button class="menu-toggle" aria-label="Toggle menu">
+                    <span class="material-icons">menu</span>
                 </button>
-                <ul id="main-menu">
-                    <li><a href="#" class="active">Início</a></li>
-                    <li><a href="#estudos">Estudos Bíblicos</a></li>
-                    <li><a href="#leituras">Leituras Recomendadas</a></li>
-                    <li><a href="#acervo">Acervo</a></li>
-                    <li><a href="#ferramentas">Ferramentas</a></li>
-                    <li><a href="#faq">FAQ</a></li>
+                <ul class="nav-links">
+                    <li><a href="index.html">Início</a></li>
+                    <li><a href="forum.html">Fórum</a></li>
+                    <li><a href="materiais.html">Materiais</a></li>
                     <li><a href="#sobre">Sobre</a></li>
-                    <li><a href="#contato">Contato</a></li>
                 </ul>
             </nav>
+            <div class="user-area">
+                <div class="user-logged-out">
+                    <button class="btn-secondary" data-auth="login">Entrar</button>
+                    <button class="btn-primary" data-auth="signup">Cadastre-se</button>
+                </div>
+                <div class="user-logged-in" style="display: none;">
+                    <button class="notification-bell">
+                        <span class="material-icons">notifications</span>
+                        <span class="notification-indicator" style="display: none;"></span>
+                    </button>
+                    <button class="user-profile">
+                        <img src="" alt="Foto de perfil" class="user-avatar">
+                        <span class="user-name"></span>
+                    </button>
+                    <div class="user-dropdown">
+                        <a href="perfil.html">Meu Perfil</a>
+                        <a href="admin.html" id="admin-link" style="display: none;">Admin</a>
+                        <button data-auth="logout">Sair</button>
+                    </div>
+                </div>
+            </div>
         </div>
     </header>
 
     <main>
-        <!-- Hero Section -->
         <section class="hero">
             <div class="container">
-                <div class="hero-content">
-                    <h2>Uma plataforma luterana confessional para estudos bíblicos, leituras recomendadas e acervo teológico gratuito e legalizado.</h2>
-                    <div class="hero-buttons">
-                        <a href="#estudos" class="btn btn-primary">Estudos Bíblicos</a>
-                        <a href="#leituras" class="btn btn-secondary">Leituras</a>
-                        <a href="#acervo" class="btn btn-secondary">Acervo Luterano</a>
-                    </div>
-                </div>
+                <h1>Bem-vindo à Comunidade Luterana</h1>
+                <p>Um espaço para aprofundar sua fé, compartilhar conhecimento e crescer em comunhão</p>
             </div>
         </section>
 
-        <!-- Liturgical panel will be inserted here dynamically -->
+        <div class="container page-content">
+            <div class="main-content">
+                <section class="featured-article" id="featured-article-section">
+                    <h2>Artigo em Destaque</h2>
+                    <div id="featured-article-content">
+                        <div class="loading-spinner"></div>
+                    </div>
+                </section>
 
-        <!-- Latest Content Section -->
-        <section class="latest-content">
-            <div class="container">
-                <h2 class="section-title">Conteúdo Recente</h2>
-                <div class="content-grid">
-                    <div class="content-column">
-                        <h3><i class="fas fa-bible"></i> Últimos Estudos</h3>
-                        <div class="content-cards" id="latest-studies">
-                            <!-- Content will be loaded dynamically -->
-                            <div class="content-card skeleton"></div>
-                            <div class="content-card skeleton"></div>
-                            <div class="content-card skeleton"></div>
-                        </div>
+                <section class="latest-content">
+                    <h2>Últimas Publicações</h2>
+                    <div class="content-grid" id="latest-content-grid">
+                        <div class="loading-spinner"></div>
                     </div>
-                    
-                    <div class="content-column">
-                        <h3><i class="fas fa-book"></i> Livro da Semana</h3>
-                        <div class="book-highlight" id="book-of-week">
-                            <!-- Content will be loaded dynamically -->
-                            <div class="book-highlight-skeleton skeleton"></div>
-                        </div>
-                    </div>
-                    
-                    <div class="content-column">
-                        <h3><i class="fas fa-file-pdf"></i> Novo no Acervo</h3>
-                        <div class="acervo-highlight" id="latest-acervo">
-                            <!-- Content will be loaded dynamically -->
-                            <div class="acervo-highlight-skeleton skeleton"></div>
-                        </div>
-                    </div>
-                </div>
+                </section>
             </div>
-        </section>
 
-        <!-- Estudos Bíblicos Section -->
-        <section id="estudos" class="section-estudos">
-            <div class="container">
-                <h2 class="section-title">Estudos Bíblicos e Doutrinários</h2>
-                <div class="filter-container">
-                    <div class="filter-group">
-                        <label for="tema-filter">Filtrar por tema:</label>
-                        <select id="tema-filter">
-                            <option value="todos">Todos os temas</option>
-                            <option value="justificacao">Justificação</option>
-                            <option value="batismo">Batismo</option>
-                            <option value="ceia">Ceia do Senhor</option>
-                            <option value="santificacao">Santificação</option>
-                            <option value="liturgia">Liturgia</option>
-                            <option value="confissao">Confissão de pecados</option>
-                            <option value="escritura">Escritura e Autoridade</option>
-                            <option value="leis">Leis Civis e Vocação</option>
-                        </select>
-                    </div>
-                    <div class="filter-group">
-                        <label for="formato-filter">Filtrar por formato:</label>
-                        <select id="formato-filter">
-                            <option value="todos">Todos os formatos</option>
-                            <option value="texto-curto">Texto curto</option>
-                            <option value="texto-longo">Texto longo</option>
-                            <option value="serie">Série semanal</option>
-                            <option value="perguntas">Perguntas & Respostas</option>
-                        </select>
+            <aside class="sidebar">
+                <div class="sidebar-widget">
+                    <h3>Leituras do Dia</h3>
+                    <div id="lectionary">
+                        <div class="loading-spinner"></div>
                     </div>
                 </div>
-                
-                <div class="estudos-grid" id="estudos-grid">
-                    <!-- Content will be loaded dynamically -->
-                    <div class="estudo-card skeleton"></div>
-                    <div class="estudo-card skeleton"></div>
-                    <div class="estudo-card skeleton"></div>
-                    <div class="estudo-card skeleton"></div>
-                    <div class="estudo-card skeleton"></div>
-                    <div class="estudo-card skeleton"></div>
+                <div class="sidebar-widget">
+                    <h3>Discussão em Alta</h3>
+                    <div id="hot-discussion">
+                        <div class="loading-spinner"></div>
+                    </div>
                 </div>
-                
-                <div class="pagination" id="estudos-pagination">
-                    <!-- Pagination will be added dynamically -->
+                <div class="sidebar-widget">
+                    <h3>Você Sabia?</h3>
+                    <div id="did-you-know">
+                        <p>A Rosa de Lutero é um símbolo conhecido mundialmente do Luteranismo, desenhada pelo próprio Martinho Lutero em 1530.</p>
+                    </div>
                 </div>
-            </div>
-        </section>
+            </aside>
+        </div>
 
-        <!-- Leituras Section -->
-        <section id="leituras" class="section-leituras">
-            <div class="container">
-                <h2 class="section-title">Recomendações de Leitura</h2>
-                
-                <div class="nivel-tabs">
-                    <button class="nivel-tab active" data-nivel="iniciantes">Iniciantes</button>
-                    <button class="nivel-tab" data-nivel="intermediarios">Intermediários</button>
-                    <button class="nivel-tab" data-nivel="avancados">Avançados</button>
-                    <button class="nivel-tab" data-nivel="complementares">Complementares</button>
-                </div>
-                
-                <div class="nivel-content" id="leituras-iniciantes">
-                    <div class="leituras-grid">
-                        <!-- Content will be loaded dynamically -->
-                        <div class="livro-card skeleton"></div>
-                        <div class="livro-card skeleton"></div>
-                        <div class="livro-card skeleton"></div>
-                        <div class="livro-card skeleton"></div>
-                    </div>
-                </div>
-                
-                <div class="nivel-content hidden" id="leituras-intermediarios">
-                    <!-- Content will be loaded dynamically -->
-                </div>
-                
-                <div class="nivel-content hidden" id="leituras-avancados">
-                    <!-- Content will be loaded dynamically -->
-                </div>
-                
-                <div class="nivel-content hidden" id="leituras-complementares">
-                    <!-- Content will be loaded dynamically -->
-                </div>
-            </div>
-        </section>
-
-        <!-- Acervo Section -->
-        <section id="acervo" class="section-acervo">
-            <div class="container">
-                <h2 class="section-title">Acervo Luterano Legalizado</h2>
-                
-                <div class="acervo-disclaimer">
-                    <i class="fas fa-info-circle"></i>
-                    <p>Todos os arquivos aqui disponíveis foram obtidos de fontes públicas ou autorizadas, com respeito à legislação de direitos autorais brasileira. Se você representa uma editora ou autor e deseja dialogar sobre esse acervo, entre em contato.</p>
-                </div>
-                
-                <div class="filter-container">
-                    <div class="filter-group">
-                        <label for="acervo-autor-filter">Filtrar por autor:</label>
-                        <select id="acervo-autor-filter">
-                            <option value="todos">Todos os autores</option>
-                            <option value="lutero">Martinho Lutero</option>
-                            <option value="chemnitz">Martim Chemnitz</option>
-                            <option value="melanchthon">Filipe Melanchthon</option>
-                            <option value="pieper">Franz Pieper</option>
-                            <option value="walther">C.F.W. Walther</option>
-                            <option value="outros">Outros</option>
-                        </select>
-                    </div>
-                    <div class="filter-group">
-                        <label for="acervo-tipo-filter">Filtrar por tipo:</label>
-                        <select id="acervo-tipo-filter">
-                            <option value="todos">Todos os tipos</option>
-                            <option value="livro">Livro</option>
-                            <option value="artigo">Artigo</option>
-                            <option value="liturgia">Liturgia</option>
-                            <option value="sermao">Sermão</option>
-                            <option value="carta">Carta</option>
-                            <option value="audio">Áudio</option>
-                            <option value="video">Vídeo</option>
-                        </select>
-                    </div>
-                    <div class="filter-group">
-                        <label for="acervo-tema-filter">Filtrar por tema:</label>
-                        <select id="acervo-tema-filter">
-                            <option value="todos">Todos os temas</option>
-                            <option value="justificacao">Justificação</option>
-                            <option value="batismo">Batismo</option>
-                            <option value="ceia">Ceia do Senhor</option>
-                            <option value="santificacao">Santificação</option>
-                            <option value="liturgia">Liturgia</option>
-                            <option value="confissao">Confissão de pecados</option>
-                            <option value="escritura">Escritura e Autoridade</option>
-                            <option value="leis">Leis Civis e Vocação</option>
-                            <option value="outros">Outros</option>
-                        </select>
-                    </div>
-                </div>
-                
-                <div class="acervo-grid" id="acervo-grid">
-                    <!-- Content will be loaded dynamically -->
-                    <div class="acervo-card skeleton"></div>
-                    <div class="acervo-card skeleton"></div>
-                    <div class="acervo-card skeleton"></div>
-                    <div class="acervo-card skeleton"></div>
-                    <div class="acervo-card skeleton"></div>
-                    <div class="acervo-card skeleton"></div>
-                </div>
-                
-                <div class="pagination" id="acervo-pagination">
-                    <!-- Pagination will be added dynamically -->
-                </div>
-            </div>
-        </section>
-
-        <!-- Ferramentas Section -->
-        <section id="ferramentas" class="section-ferramentas">
-            <div class="container">
-                <h2 class="section-title">Ferramentas para a Vida Cristã</h2>
-                
-                <!-- Current liturgical readings display -->
-                <div class="current-readings">
-                    <!-- Content will be populated by liturgical calendar -->
-                </div>
-                
-                <div class="ferramentas-grid">
-                    <div class="ferramenta-card">
-                        <div class="ferramenta-icon">
-                            <i class="fas fa-book-reader"></i>
-                        </div>
-                        <h3>Plano de Leitura Bíblica</h3>
-                        <p>Leia a Bíblia inteira em um ano com nosso plano de leitura diária.</p>
-                        <a href="#" class="btn btn-secondary" id="btn-plano-leitura">Acessar</a>
-                    </div>
-                    
-                    <div class="ferramenta-card">
-                        <div class="ferramenta-icon">
-                            <i class="fas fa-pray"></i>
-                        </div>
-                        <h3>Devocionários</h3>
-                        <p>Devocionários diários para orientar seus momentos de oração e meditação.</p>
-                        <a href="#" class="btn btn-secondary" id="btn-devocionarios">Acessar</a>
-                    </div>
-                    
-                    <div class="ferramenta-card">
-                        <div class="ferramenta-icon">
-                            <i class="fas fa-calendar-alt"></i>
-                        </div>
-                        <h3>Calendário Litúrgico</h3>
-                        <p>Acompanhe o ano litúrgico da igreja luterana (IELB).</p>
-                        <a href="#" class="btn btn-secondary" id="btn-calendario">Acessar</a>
-                    </div>
-                    
-                    <div class="ferramenta-card">
-                        <div class="ferramenta-icon">
-                            <i class="fas fa-table"></i>
-                        </div>
-                        <h3>Leituras Diárias</h3>
-                        <p>Tabelas de leituras diárias seguindo LCMS, IELB e LSB.</p>
-                        <a href="#" class="btn btn-secondary" id="btn-leituras-diarias">Acessar</a>
-                    </div>
-                    
-                    <div class="ferramenta-card">
-                        <div class="ferramenta-icon">
-                            <i class="fas fa-podcast"></i>
-                        </div>
-                        <h3>Recomendações</h3>
-                        <p>Canais, podcasts e igrejas locais recomendadas.</p>
-                        <a href="#" class="btn btn-secondary" id="btn-recomendacoes">Acessar</a>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- FAQ Section -->
-        <section id="faq" class="section-faq">
-            <div class="container">
-                <h2 class="section-title">Perguntas Frequentes</h2>
-                
-                <div class="faq-container" id="faq-accordion">
-                    <!-- Content will be loaded dynamically -->
-                    <div class="faq-item skeleton">
-                        <div class="faq-question">
-                            <div class="skeleton-line"></div>
-                        </div>
-                    </div>
-                    <div class="faq-item skeleton">
-                        <div class="faq-question">
-                            <div class="skeleton-line"></div>
-                        </div>
-                    </div>
-                    <div class="faq-item skeleton">
-                        <div class="faq-question">
-                            <div class="skeleton-line"></div>
-                        </div>
-                    </div>
-                    <div class="faq-item skeleton">
-                        <div class="faq-question">
-                            <div class="skeleton-line"></div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Sobre Section -->
-        <section id="sobre" class="section-sobre">
-            <div class="container">
-                <h2 class="section-title">Sobre o Projeto</h2>
-                
-                <div class="sobre-content">
-                    <div class="luther-rose-large">
-                        <img src="logo_luther_rose.png" alt="Rosa de Lutero">
-                    </div>
-                    <div class="sobre-text">
-                        <p>O Irmão Luterano é um projeto voluntário e anônimo, sem fins lucrativos, que visa servir a Igreja cristã com recursos teológicos sérios e confessionais. Aqui buscamos promover a Palavra de Deus conforme ensinada nas Escrituras e confessada pela Igreja Luterana, especialmente segundo a tradição da IELB e da Reforma.</p>
-                        
-                        <p>Nossa missão é oferecer materiais de estudo, recomendações de leitura e um acervo digital de recursos teológicos luteranos, sempre respeitando os direitos autorais e priorizando a doutrina pura.</p>
-                        
-                        <p>Este projeto não possui vínculo oficial com nenhuma denominação específica, sendo uma iniciativa independente para edificação dos irmãos na fé.</p>
-                        
-                        <blockquote>
-                            "Pois não me envergonho do evangelho, porque é o poder de Deus para a salvação de todo aquele que crê." (Romanos 1:16)
-                        </blockquote>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Contato Section -->
-        <section id="contato" class="section-contato">
-            <div class="container">
-                <h2 class="section-title">Contato</h2>
-                
-                <div class="contato-container">
-                    <form id="contato-form" class="contato-form">
-                        <div class="form-group">
-                            <label for="nome">Nome (opcional)</label>
-                            <input type="text" id="nome" name="nome" placeholder="Seu nome">
-                        </div>
-                        
-                        <div class="form-group">
-                            <label for="email">E-mail (opcional)</label>
-                            <input type="email" id="email" name="email" placeholder="Seu e-mail">
-                        </div>
-                        
-                        <div class="form-group">
-                            <label for="tipo-mensagem">Tipo de Mensagem</label>
-                            <select id="tipo-mensagem" name="tipo-mensagem" required>
-                                <option value="duvida">Dúvida</option>
-                                <option value="sugestao">Sugestão</option>
-                                <option value="oracao">Pedido de Oração</option>
-                                <option value="outro">Outro</option>
-                            </select>
-                        </div>
-                        
-                        <div class="form-group">
-                            <label for="mensagem">Mensagem</label>
-                            <textarea id="mensagem" name="mensagem" rows="5" placeholder="Sua mensagem..." required></textarea>
-                        </div>
-                        
-                        <button type="submit" class="btn btn-primary">Enviar Mensagem</button>
-                    </form>
-                    
-                    <div class="contato-info">
-                        <p>Você também pode entrar em contato diretamente através do e-mail:</p>
-                        <a href="mailto:irmaoluterano@gmail.com" class="email-link">
-                            <i class="fas fa-envelope"></i> irmaoluterano@gmail.com
-                        </a>
-                        
-                        <div class="contato-disclaimer">
-                            <p>Todos os contatos são tratados com confidencialidade. Pedidos de oração são recebidos com seriedade e levados em nossas orações pessoais.</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
     </main>
 
-    <footer>
+    <footer id="main-footer">
         <div class="container">
             <div class="footer-content">
-                <div class="footer-logo">
-                    <img src="logo_luther_rose.png" alt="Rosa de Lutero" class="luther-rose-small">
-                    <h3>O Irmão Luterano</h3>
+                <div class="footer-section">
+                    <h3>Irmão Luterano</h3>
+                    <p>Construindo comunidade através da fé</p>
                 </div>
-                
-                <div class="footer-nav">
-                    <h4>Navegação</h4>
+                <div class="footer-section">
+                    <h4>Links Úteis</h4>
                     <ul>
-                        <li><a href="#">Início</a></li>
-                        <li><a href="#estudos">Estudos Bíblicos</a></li>
-                        <li><a href="#leituras">Leituras</a></li>
-                        <li><a href="#acervo">Acervo</a></li>
-                        <li><a href="#ferramentas">Ferramentas</a></li>
-                        <li><a href="#faq">FAQ</a></li>
                         <li><a href="#sobre">Sobre</a></li>
                         <li><a href="#contato">Contato</a></li>
+                        <li><a href="#privacidade">Política de Privacidade</a></li>
                     </ul>
                 </div>
-                
-                <div class="footer-legal">
-                    <h4>Informações Legais</h4>
-                    <p>Todo o conteúdo deste site respeita os direitos autorais. Os materiais disponibilizados gratuitamente estão em domínio público ou possuem autorização para distribuição.</p>
+                <div class="footer-section">
+                    <h4>Redes Sociais</h4>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook">Facebook</a>
+                        <a href="#" aria-label="Instagram">Instagram</a>
+                        <a href="#" aria-label="YouTube">YouTube</a>
+                    </div>
                 </div>
             </div>
-            
             <div class="footer-bottom">
-                <p>&copy; <span id="current-year"></span> O Irmão Luterano. Todos os direitos reservados.</p>
-                <p>"Sola Scriptura, Sola Fide, Sola Gratia, Solus Christus, Soli Deo Gloria"</p>
+                <p>&copy; 2025 Irmão Luterano. Todos os direitos reservados.</p>
             </div>
         </div>
     </footer>
 
-    <!-- Modals -->
-    <div id="modal-container" class="modal-container">
-        <div class="modal">
+    <div id="auth-modal" class="modal">
+        <div class="modal-content">
             <button class="modal-close">&times;</button>
-            <div class="modal-content" id="modal-content">
-                <!-- Dynamic content will be loaded here -->
+            <div class="auth-tabs">
+                <button class="auth-tab active" data-tab="login">Login</button>
+                <button class="auth-tab" data-tab="signup">Cadastro</button>
+            </div>
+            <div class="auth-form-container">
+                <form id="login-form" class="auth-form active">
+                    <h2>Entrar</h2>
+                    <div class="form-group">
+                        <label for="login-email">E-mail</label>
+                        <input type="email" id="login-email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="login-password">Senha</label>
+                        <input type="password" id="login-password" required>
+                    </div>
+                    <div class="form-error" id="login-error"></div>
+                    <button type="submit" class="btn-primary">Entrar</button>
+                    <div class="social-login-divider">
+                        <span>ou</span>
+                    </div>
+                    <button type="button" class="btn-social-google" data-auth="google">
+                        <img src="/images/google-icon.png" alt="Google icon">
+                        Entrar com Google
+                    </button>
+                </form>
+                <form id="signup-form" class="auth-form">
+                    <h2>Criar Conta</h2>
+                    <div class="form-group">
+                        <label for="signup-name">Nome</label>
+                        <input type="text" id="signup-name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="signup-email">E-mail</label>
+                        <input type="email" id="signup-email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="signup-password">Senha</label>
+                        <input type="password" id="signup-password" required minlength="6">
+                    </div>
+                    <div class="form-error" id="signup-error"></div>
+                    <button type="submit" class="btn-primary">Cadastrar</button>
+                </form>
             </div>
         </div>
     </div>
 
-    <script src="app.js" type="module"></script>
+    <script type="module" src="main.js"></script>
+    <script type="module" src="features/home/index.js"></script>
 </body>
 </html>

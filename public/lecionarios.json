@@ -1,0 +1,2379 @@
+{
+  "Serie A": [
+    {
+      "temporada": "Advento",
+      "cor_liturgica": "Azul ou Roxo",
+      "data": "2025-11-30",
+      "nome": "Primeiro Domingo do Advento",
+      "leituras": {
+        "primeira_leitura": "Isaías 2:1-5",
+        "salmo": "Salmo 122",
+        "epistola": "Romanos 13:(8-10) 11-14",
+        "evangelho": "Mateus 21:1-11 ou Mateus 24:36-44"
+      }
+    },
+    {
+      "temporada": "Advento",
+      "cor_liturgica": "Azul ou Roxo",
+      "data": "2025-12-07",
+      "nome": "Segundo Domingo do Advento",
+      "leituras": {
+        "primeira_leitura": "Isaías 11:1-10",
+        "salmo": "Salmo 72:1-7",
+        "epistola": "Romanos 15:4-13",
+        "evangelho": "Mateus 3:1-12"
+      }
+    },
+    {
+      "temporada": "Advento",
+      "cor_liturgica": "Azul ou Roxo",
+      "data": "2025-12-14",
+      "nome": "Terceiro Domingo do Advento",
+      "leituras": {
+        "primeira_leitura": "Isaías 35:1-10",
+        "salmo": "Salmo 146",
+        "epistola": "Tiago 5:7-11",
+        "evangelho": "Mateus 11:2-15"
+      }
+    },
+    {
+      "temporada": "Advento",
+      "cor_liturgica": "Azul ou Roxo",
+      "data": "2025-12-21",
+      "nome": "Quarto Domingo do Advento",
+      "leituras": {
+        "primeira_leitura": "Isaías 7:10-17",
+        "salmo": "Salmo 24",
+        "epistola": "Romanos 1:1-7",
+        "evangelho": "Mateus 1:18-25"
+      }
+    },
+    {
+      "temporada": "Natal",
+      "cor_liturgica": "Branco",
+      "data": "2025-12-24",
+      "nome": "A Natividade de Nosso Senhor (Véspera de Natal)",
+      "leituras": {
+        "primeira_leitura": "Isaías 7:10-14",
+        "salmo": "Salmo 110:1-4",
+        "epistola": "1 João 4:7-16",
+        "evangelho": "Mateus 1:18-25"
+      }
+    },
+    {
+      "temporada": "Natal",
+      "cor_liturgica": "Branco",
+      "data": "2025-12-25",
+      "nome": "A Natividade de Nosso Senhor (Meia-noite)",
+      "leituras": {
+        "primeira_leitura": "Isaías 9:2-7",
+        "salmo": "Salmo 96",
+        "epistola": "Tito 2:11-14",
+        "evangelho": "Lucas 2:1-14 (15-20)"
+      }
+    },
+    {
+      "temporada": "Natal",
+      "cor_liturgica": "Branco",
+      "data": "2025-12-25",
+      "nome": "A Natividade de Nosso Senhor (Alvorada)",
+      "leituras": {
+        "primeira_leitura": "Isaías 62:10-12",
+        "salmo": "Salmo 98",
+        "epistola": "Tito 3:4-7",
+        "evangelho": "Lucas 2:(1-14) 15-20"
+      }
+    },
+    {
+      "temporada": "Natal",
+      "cor_liturgica": "Branco",
+      "data": "2025-12-25",
+      "nome": "A Natividade de Nosso Senhor (Dia)",
+      "leituras": {
+        "primeira_leitura": "Isaías 52:7-10",
+        "salmo": "Salmo 2",
+        "epistola": "Hebreus 1:1-6 (7-12)",
+        "evangelho": "João 1:1-14 (15-18)"
+      }
+    },
+    {
+      "temporada": "Natal",
+      "cor_liturgica": "Branco",
+      "data": "2025-12-28",
+      "nome": "Primeiro Domingo após o Natal",
+      "leituras": {
+        "primeira_leitura": "Isaías 63:7-14",
+        "salmo": "Salmo 111",
+        "epistola": "Gálatas 4:4-7",
+        "evangelho": "Mateus 2:13-23"
+      }
+    },
+    {
+      "temporada": "Natal",
+      "cor_liturgica": "Branco",
+      "data": "2025-12-28",
+      "nome": "Os Santos Inocentes",
+      "leituras": {
+        "primeira_leitura": "Jeremias 31:15-17",
+        "salmo": "Salmo 54",
+        "epistola": "Apocalipse 14:1-5",
+        "evangelho": "Mateus 2:13-18"
+      }
+    },
+    {
+      "temporada": "Natal",
+      "cor_liturgica": "Branco",
+      "data": "2025-12-31",
+      "nome": "Véspera da Circuncisão e Nome de Jesus (Véspera de Ano Novo)",
+      "leituras": {
+        "primeira_leitura": "Isaías 30:(8-14) 15-17",
+        "salmo": "Salmo 90:1-12",
+        "epistola": "Romanos 8:31b-39",
+        "evangelho": "Lucas 12:35-40"
+      }
+    },
+    {
+      "temporada": "Ano Novo",
+      "data": "2026-01-01",
+      "nome": "Circuncisão e Nome de Jesus (Dia de Ano Novo)",
+      "leituras": {
+        "primeira_leitura": "Números 6:22-27",
+        "salmo": "Salmo 8",
+        "epistola": "Gálatas 3:23-29",
+        "evangelho": "Lucas 2:21"
+      }
+    },
+    {
+      "temporada": "Epifania",
+      "cor_liturgica": "Verde",
+      "data": "2026-01-04",
+      "nome": "Segundo Domingo após o Natal",
+      "leituras": {
+        "primeira_leitura": "1 Reis 3:4-15",
+        "salmo": "Salmo 119:97-104",
+        "epistola": "Efésios 1:3-14",
+        "evangelho": "Lucas 2:40-52"
+      }
+    },
+    {
+      "temporada": "Epifania",
+      "cor_liturgica": "Branco",
+      "data": "2026-01-06",
+      "nome": "A Epifania de Nosso Senhor",
+      "leituras": {
+        "primeira_leitura": "Isaías 60:1-6",
+        "salmo": "Salmo 72:1-11 (12-15)",
+        "epistola": "Efésios 3:1-12",
+        "evangelho": "Mateus 2:1-12"
+      }
+    },
+    {
+      "temporada": "Epifania",
+      "cor_liturgica": "Verde",
+      "data": "2026-01-11",
+      "nome": "O Batismo de Nosso Senhor",
+      "leituras": {
+        "primeira_leitura": "Isaías 42:1-9",
+        "salmo": "Salmo 29",
+        "epistola": "Romanos 6:1-11",
+        "evangelho": "Mateus 3:13-17"
+      }
+    },
+    {
+      "temporada": "Epifania",
+      "cor_liturgica": "Verde",
+      "data": "2026-01-18",
+      "nome": "Segundo Domingo após a Epifania",
+      "leituras": {
+        "primeira_leitura": "Isaías 49:1-7",
+        "salmo": "Salmo 40:1-11",
+        "epistola": "1 Coríntios 1:1-9",
+        "evangelho": "João 1:29-42a"
+      }
+    },
+    {
+      "temporada": "Epifania",
+      "cor_liturgica": "Verde",
+      "data": "2026-01-25",
+      "nome": "Terceiro Domingo após a Epifania",
+      "leituras": {
+        "primeira_leitura": "Isaías 9:1-4",
+        "salmo": "Salmo 27:1-9 (10-14)",
+        "epistola": "1 Coríntios 1:10-18",
+        "evangelho": "Mateus 4:12-25"
+      }
+    },
+    {
+      "temporada": "Epifania",
+      "cor_liturgica": "Verde",
+      "data": "2026-02-01",
+      "nome": "Quarto Domingo após a Epifania",
+      "leituras": {
+        "primeira_leitura": "Miquéias 6:1-8",
+        "salmo": "Salmo 15",
+        "epistola": "1 Coríntios 1:18-31",
+        "evangelho": "Mateus 5:1-12"
+      }
+    },
+    {
+      "temporada": "Epifania",
+      "cor_liturgica": "Verde",
+      "data": "2026-02-08",
+      "nome": "Quinto Domingo após a Epifania",
+      "leituras": {
+        "primeira_leitura": "Isaías 58:3-9a",
+        "salmo": "Salmo 112:1-9",
+        "epistola": "1 Coríntios 2:1-12 (13-16)",
+        "evangelho": "Mateus 5:13-20"
+      }
+    },
+    {
+      "temporada": "Epifania",
+      "cor_liturgica": "Branco",
+      "data": "2026-02-15",
+      "nome": "A Transfiguração de Nosso Senhor",
+      "leituras": {
+        "primeira_leitura": "Êxodo 24:8-18",
+        "salmo": "Salmo 2:6-12",
+        "epistola": "2 Pedro 1:16-21",
+        "evangelho": "Mateus 17:1-9"
+      }
+    },
+    {
+      "temporada": "Quaresma",
+      "cor_liturgica": "Preto",
+      "data": "2026-02-18",
+      "nome": "Quarta-feira de Cinzas",
+      "leituras": {
+        "primeira_leitura": "Joel 2:12-19",
+        "salmo": "Salmo 51:1-13 (14-19)",
+        "epistola": "2 Coríntios 5:20b-6:10",
+        "evangelho": "Mateus 6:1-6, 16-21"
+      }
+    },
+    {
+      "temporada": "Quaresma",
+      "cor_liturgica": "Roxo",
+      "data": "2026-02-22",
+      "nome": "Primeiro Domingo da Quaresma",
+      "leituras": {
+        "primeira_leitura": "Gênesis 3:1-21",
+        "salmo": "Salmo 32:1-7",
+        "epistola": "Romanos 5:12-19",
+        "evangelho": "Mateus 4:1-11"
+      }
+    },
+    {
+      "temporada": "Quaresma",
+      "cor_liturgica": "Roxo",
+      "data": "2026-03-01",
+      "nome": "Segundo Domingo da Quaresma",
+      "leituras": {
+        "primeira_leitura": "Gênesis 12:1-9",
+        "salmo": "Salmo 121",
+        "epistola": "Romanos 4:1-8, 13-17",
+        "evangelho": "João 3:1-17"
+      }
+    },
+    {
+      "temporada": "Quaresma",
+      "cor_liturgica": "Roxo",
+      "data": "2026-03-08",
+      "nome": "Terceiro Domingo da Quaresma",
+      "leituras": {
+        "primeira_leitura": "Êxodo 17:1-7",
+        "salmo": "Salmo 95:1-9",
+        "epistola": "Romanos 5:1-8",
+        "evangelho": "João 4:5-26 (27-30, 39-42)"
+      }
+    },
+    {
+      "temporada": "Quaresma",
+      "cor_liturgica": "Roxo",
+      "data": "2026-03-15",
+      "nome": "Quarto Domingo da Quaresma",
+      "leituras": {
+        "primeira_leitura": "Isaías 42:14-21",
+        "salmo": "Salmo 142",
+        "epistola": "Efésios 5:8-14",
+        "evangelho": "João 9:1-41 ou João 9:1-7, 13-17, 34-39"
+      }
+    },
+    {
+      "temporada": "Quaresma",
+      "cor_liturgica": "Roxo",
+      "data": "2026-03-22",
+      "nome": "Quinto Domingo da Quaresma",
+      "leituras": {
+        "primeira_leitura": "Ezequiel 37:1-14",
+        "salmo": "Salmo 130",
+        "epistola": "Romanos 8:1-11",
+        "evangelho": "João 11:1-45 (46-53) ou João 11:17-27, 38-53"
+      }
+    },
+    {
+      "temporada": "Semana Santa",
+      "cor_liturgica": "Roxo",
+      "data": "2026-03-29",
+      "nome": "Domingo de Ramos (Palmarum)",
+      "leituras": {
+        "primeira_leitura": "Isaías 50:4-9a",
+        "salmo": "Salmo 118:19-29 ou Salmo 31:9-16",
+        "epistola": "Filipenses 2:5-11",
+        "evangelho": "João 12:12-19 procissão; Mateus 26:1-27:66 ou Mateus 27:11-66 ou João 12:20-43"
+      }
+    },
+    {
+      "temporada": "Semana Santa",
+      "cor_liturgica": "Branco",
+      "data": "2026-04-02",
+      "nome": "Quinta-feira Santa (Maundy)",
+      "leituras": {
+        "primeira_leitura": "Êxodo 24:3-11",
+        "salmo": "Salmo 116:12-19",
+        "epistola": "Hebreus 9:11-22",
+        "evangelho": "Mateus 26:17-30"
+      }
+    },
+    {
+      "temporada": "Semana Santa",
+      "cor_liturgica": "Preto",
+      "data": "2026-04-03",
+      "nome": "Sexta-feira Santa",
+      "leituras": {
+        "primeira_leitura": "Isaías 52:13-53:12",
+        "salmo": "Salmo 22 ou Salmo 31",
+        "epistola": "Hebreus 4:14-16; 5:7-9",
+        "evangelho": "João 18:1-19:42 ou João 19:17-30"
+      }
+    },
+    {
+      "temporada": "Páscoa",
+      "cor_liturgica": "Branco",
+      "data": "2026-04-05",
+      "nome": "A Ressurreição de Nosso Senhor (Nascer do Sol)",
+      "leituras": {
+        "primeira_leitura": "Êxodo 14:10-15:1",
+        "salmo": "Salmo 118:15-29 ou O Cântico de Moisés e Israel",
+        "epistola": "1 Coríntios 15:1-11",
+        "evangelho": "João 20:1-18"
+      }
+    },
+    {
+      "temporada": "Páscoa",
+      "cor_liturgica": "Branco",
+      "data": "2026-04-05",
+      "nome": "A Ressurreição de Nosso Senhor",
+      "leituras": {
+        "primeira_leitura": "Atos 10:34-43 ou Jeremias 31:1-6",
+        "salmo": "Salmo 16",
+        "epistola": "Colossenses 3:1-4",
+        "evangelho": "Mateus 28:1-10"
+      }
+    },
+    {
+      "temporada": "Páscoa",
+      "cor_liturgica": "Branco",
+      "data": "2026-04-12",
+      "nome": "Segundo Domingo de Páscoa",
+      "leituras": {
+        "primeira_leitura": "Atos 5:29-42",
+        "salmo": "Salmo 148",
+        "epistola": "1 Pedro 1:3-9",
+        "evangelho": "João 20:19-31"
+      }
+    },
+    {
+      "temporada": "Páscoa",
+      "cor_liturgica": "Branco",
+      "data": "2026-04-19",
+      "nome": "Terceiro Domingo de Páscoa",
+      "leituras": {
+        "primeira_leitura": "Atos 2:14a, 36-41",
+        "salmo": "Salmo 116:1-14",
+        "epistola": "1 Pedro 1:17-25",
+        "evangelho": "Lucas 24:13-35"
+      }
+    },
+    {
+      "temporada": "Páscoa",
+      "cor_liturgica": "Branco",
+      "data": "2026-04-26",
+      "nome": "Quarto Domingo de Páscoa",
+      "leituras": {
+        "primeira_leitura": "Atos 2:42-47",
+        "salmo": "Salmo 23",
+        "epistola": "1 Pedro 2:19-25",
+        "evangelho": "João 10:1-10"
+      }
+    },
+    {
+      "temporada": "Páscoa",
+      "cor_liturgica": "Branco",
+      "data": "2026-05-03",
+      "nome": "Quinto Domingo de Páscoa",
+      "leituras": {
+        "primeira_leitura": "Atos 6:1-9; 7:2a, 51-60",
+        "salmo": "Salmo 146",
+        "epistola": "1 Pedro 2:2-10",
+        "evangelho": "João 14:1-14"
+      }
+    },
+    {
+      "temporada": "Páscoa",
+      "cor_liturgica": "Branco",
+      "data": "2026-05-10",
+      "nome": "Sexto Domingo de Páscoa",
+      "leituras": {
+        "primeira_leitura": "Atos 17:16-31",
+        "salmo": "Salmo 66:8-20",
+        "epistola": "1 Pedro 3:13-22",
+        "evangelho": "João 14:15-21"
+      }
+    },
+    {
+      "temporada": "Páscoa",
+      "cor_liturgica": "Branco",
+      "data": "2026-05-14",
+      "nome": "A Ascensão de Nosso Senhor",
+      "leituras": {
+        "primeira_leitura": "Atos 1:1-11",
+        "salmo": "Salmo 47",
+        "epistola": "Efésios 1:15-23",
+        "evangelho": "Lucas 24:44-53"
+      }
+    },
+    {
+      "temporada": "Páscoa",
+      "cor_liturgica": "Branco",
+      "data": "2026-05-17",
+      "nome": "Sétimo Domingo de Páscoa",
+      "leituras": {
+        "primeira_leitura": "Atos 1:12-26",
+        "salmo": "Salmo 68:1-10",
+        "epistola": "1 Pedro 4:12-19; 5:6-11",
+        "evangelho": "João 17:1-11"
+      }
+    },
+    {
+      "temporada": "Pentecostes",
+      "cor_liturgica": "Vermelho",
+      "data": "2026-05-24",
+      "nome": "O Dia de Pentecostes",
+      "leituras": {
+        "primeira_leitura": "Números 11:24-30",
+        "salmo": "Salmo 25:1-15",
+        "epistola": "Atos 2:1-21",
+        "evangelho": "João 7:37-39"
+      }
+    },
+    {
+      "temporada": "Trindade",
+      "cor_liturgica": "Branco",
+      "data": "2026-05-31",
+      "nome": "A Santíssima Trindade",
+      "leituras": {
+        "primeira_leitura": "Gênesis 1:1-2:4a",
+        "salmo": "Salmo 8",
+        "epistola": "Atos 2:14a, 22-36",
+        "evangelho": "Mateus 28:16-20"
+      }
+    },
+    {
+      "temporada": "Pentecostes",
+      "cor_liturgica": "Verde",
+      "data": "2026-06-07",
+      "nome": "Segundo Domingo após Pentecostes",
+      "leituras": {
+        "primeira_leitura": "Oséias 5:15-6:6",
+        "salmo": "Salmo 119:65-72",
+        "epistola": "Romanos 4:13-25",
+        "evangelho": "Mateus 9:9-13"
+      }
+    },
+    {
+      "temporada": "Pentecostes",
+      "cor_liturgica": "Verde",
+      "data": "2026-06-14",
+      "nome": "Terceiro Domingo após Pentecostes",
+      "leituras": {
+        "primeira_leitura": "Êxodo 19:2-8",
+        "salmo": "Salmo 100",
+        "epistola": "Romanos 5:6-15",
+        "evangelho": "Mateus 9:35-10:8 (9-20)"
+      }
+    },
+    {
+      "temporada": "Pentecostes",
+      "cor_liturgica": "Verde",
+      "data": "2026-06-21",
+      "nome": "Quarto Domingo após Pentecostes",
+      "leituras": {
+        "primeira_leitura": "Jeremias 20:7-13",
+        "salmo": "Salmo 91:1-10 (11-16)",
+        "epistola": "Romanos 6:12-23",
+        "evangelho": "Mateus 10:5a, 21-33"
+      }
+    },
+    {
+      "temporada": "Pentecostes",
+      "cor_liturgica": "Verde",
+      "data": "2026-06-28",
+      "nome": "Quinto Domingo após Pentecostes",
+      "leituras": {
+        "primeira_leitura": "Jeremias 28:5-9",
+        "salmo": "Salmo 119:153-160",
+        "epistola": "Romanos 7:1-13",
+        "evangelho": "Mateus 10:34-42"
+      }
+    },
+    {
+      "temporada": "Pentecostes",
+      "cor_liturgica": "Verde",
+      "data": "2026-07-05",
+      "nome": "Sexto Domingo após Pentecostes",
+      "leituras": {
+        "primeira_leitura": "Zacarias 9:9-12",
+        "salmo": "Salmo 145:1-14",
+        "epistola": "Romanos 7:14-25a",
+        "evangelho": "Mateus 11:25-30"
+      }
+    },
+    {
+      "temporada": "Pentecostes",
+      "cor_liturgica": "Verde",
+      "data": "2026-07-12",
+      "nome": "Sétimo Domingo após Pentecostes",
+      "leituras": {
+        "primeira_leitura": "Isaías 55:10-13",
+        "salmo": "Salmo 65:(1-8) 9-13",
+        "epistola": "Romanos 8:12-17",
+        "evangelho": "Mateus 13:1-9, 18-23"
+      }
+    },
+    {
+      "temporada": "Pentecostes",
+      "cor_liturgica": "Verde",
+      "data": "2026-07-19",
+      "nome": "Oitavo Domingo após Pentecostes",
+      "leituras": {
+        "primeira_leitura": "Isaías 44:6-8",
+        "salmo": "Salmo 119:57-64",
+        "epistola": "Romanos 8:18-27",
+        "evangelho": "Mateus 13:24-30, 36-43"
+      }
+    },
+    {
+      "temporada": "Pentecostes",
+      "cor_liturgica": "Verde",
+      "data": "2026-07-26",
+      "nome": "Nono Domingo após Pentecostes",
+      "leituras": {
+        "primeira_leitura": "Deuteronômio 7:6-9",
+        "salmo": "Salmo 125",
+        "epistola": "Romanos 8:28-39",
+        "evangelho": "Mateus 13:44-52"
+      }
+    },
+    {
+      "temporada": "Pentecostes",
+      "cor_liturgica": "Verde",
+      "data": "2026-08-02",
+      "nome": "Décimo Domingo após Pentecostes",
+      "leituras": {
+        "primeira_leitura": "Isaías 55:1-5",
+        "salmo": "Salmo 136:1-9 (23-26)",
+        "epistola": "Romanos 9:1-5 (6-13)",
+        "evangelho": "Mateus 14:13-21"
+      }
+    },
+    {
+      "temporada": "Pentecostes",
+      "cor_liturgica": "Verde",
+      "data": "2026-08-09",
+      "nome": "Décimo Primeiro Domingo após Pentecostes",
+      "leituras": {
+        "primeira_leitura": "Jó 38:4-18",
+        "salmo": "Salmo 18:1-6 (7-16)",
+        "epistola": "Romanos 10:5-17",
+        "evangelho": "Mateus 14:22-33"
+      }
+    },
+    {
+      "temporada": "Pentecostes",
+      "cor_liturgica": "Verde",
+      "data": "2026-08-16",
+      "nome": "Décimo Segundo Domingo após Pentecostes",
+      "leituras": {
+        "primeira_leitura": "Isaías 56:1, 6-8",
+        "salmo": "Salmo 67",
+        "epistola": "Romanos 11:1-2a, 13-15, 28-32",
+        "evangelho": "Mateus 15:21-28"
+      }
+    },
+    {
+      "temporada": "Pentecostes",
+      "cor_liturgica": "Verde",
+      "data": "2026-08-23",
+      "nome": "Décimo Terceiro Domingo após Pentecostes",
+      "leituras": {
+        "primeira_leitura": "Isaías 51:1-6",
+        "salmo": "Salmo 138",
+        "epistola": "Romanos 11:33-12:8",
+        "evangelho": "Mateus 16:13-20"
+      }
+    },
+    {
+      "temporada": "Pentecostes",
+      "cor_liturgica": "Verde",
+      "data": "2026-08-30",
+      "nome": "Décimo Quarto Domingo após Pentecostes",
+      "leituras": {
+        "primeira_leitura": "Jeremias 15:15-21",
+        "salmo": "Salmo 26",
+        "epistola": "Romanos 12:9-21",
+        "evangelho": "Mateus 16:21-28"
+      }
+    },
+    {
+      "temporada": "Pentecostes",
+      "cor_liturgica": "Verde",
+      "data": "2026-09-06",
+      "nome": "Décimo Quinto Domingo após Pentecostes",
+      "leituras": {
+        "primeira_leitura": "Ezequiel 33:7-9",
+        "salmo": "Salmo 32:1-7",
+        "epistola": "Romanos 13:1-10",
+        "evangelho": "Mateus 18:1-20"
+      }
+    },
+    {
+      "temporada": "Pentecostes",
+      "cor_liturgica": "Verde",
+      "data": "2026-09-13",
+      "nome": "Décimo Sexto Domingo após Pentecostes",
+      "leituras": {
+        "primeira_leitura": "Gênesis 50:15-21",
+        "salmo": "Salmo 103:1-12",
+        "epistola": "Romanos 14:1-12",
+        "evangelho": "Mateus 18:21-35"
+      }
+    },
+    {
+      "temporada": "Pentecostes",
+      "cor_liturgica": "Verde",
+      "data": "2026-09-20",
+      "nome": "Décimo Sétimo Domingo após Pentecostes",
+      "leituras": {
+        "primeira_leitura": "Isaías 55:6-9",
+        "salmo": "Salmo 27:1-9",
+        "epistola": "Filipenses 1:12-14, 19-30",
+        "evangelho": "Mateus 20:1-16"
+      }
+    },
+    {
+      "temporada": "Pentecostes",
+      "cor_liturgica": "Verde",
+      "data": "2026-09-27",
+      "nome": "Décimo Oitavo Domingo após Pentecostes",
+      "leituras": {
+        "primeira_leitura": "Ezequiel 18:1-4, 25-32",
+        "salmo": "Salmo 25:1-10",
+        "epistola": "Filipenses 2:1-4 (5-13) 14-18",
+        "evangelho": "Mateus 21:23-27 (28-32)"
+      }
+    },
+    {
+      "temporada": "Pentecostes",
+      "cor_liturgica": "Verde",
+      "data": "2026-10-04",
+      "nome": "Décimo Nono Domingo após Pentecostes",
+      "leituras": {
+        "primeira_leitura": "Isaías 5:1-7",
+        "salmo": "Salmo 80:7-19",
+        "epistola": "Filipenses 3:4b-14",
+        "evangelho": "Mateus 21:33-46"
+      }
+    },
+    {
+      "temporada": "Pentecostes",
+      "cor_liturgica": "Verde",
+      "data": "2026-10-11",
+      "nome": "Vigésimo Domingo após Pentecostes",
+      "leituras": {
+        "primeira_leitura": "Isaías 25:6-9",
+        "salmo": "Salmo 23",
+        "epistola": "Filipenses 4:4-13",
+        "evangelho": "Mateus 22:1-14"
+      }
+    },
+    {
+      "temporada": "Pentecostes",
+      "cor_liturgica": "Verde",
+      "data": "2026-10-18",
+      "nome": "Vigésimo Primeiro Domingo após Pentecostes",
+      "leituras": {
+        "primeira_leitura": "Isaías 45:1-7",
+        "salmo": "Salmo 96:1-9 (10-13)",
+        "epistola": "1 Tessalonicenses 1:1-10",
+        "evangelho": "Mateus 22:15-22"
+      }
+    },
+    {
+      "temporada": "Reforma",
+      "cor_liturgica": "Vermelho",
+      "data": "2026-10-25",
+      "nome": "Dia da Reforma (Observado)",
+      "leituras": {
+        "primeira_leitura": "Apocalipse 14:6-7",
+        "salmo": "Salmo 46",
+        "epistola": "Romanos 3:19-28",
+        "evangelho": "Mateus 11:12-19 ou João 8:31-36"
+      }
+    },
+    {
+      "temporada": "Dia de Todos os Santos",
+      "cor_liturgica": "Branco",
+      "data": "2026-11-01",
+      "nome": "Dia de Todos os Santos",
+      "leituras": {
+        "primeira_leitura": "Apocalipse 7:(2-8) 9-17",
+        "salmo": "Salmo 149",
+        "epistola": "1 João 3:1-3",
+        "evangelho": "Mateus 5:1-12"
+      }
+    },
+    {
+      "temporada": "Pentecostes",
+      "cor_liturgica": "Verde",
+      "data": "2026-11-08",
+      "nome": "Vigésimo Quarto Domingo após Pentecostes",
+      "leituras": {
+        "primeira_leitura": "Amós 5:18-24",
+        "salmo": "Salmo 70",
+        "epistola": "1 Tessalonicenses 4:13-18",
+        "evangelho": "Mateus 25:1-13"
+      }
+    },
+    {
+      "temporada": "Pentecostes",
+      "cor_liturgica": "Verde",
+      "data": "2026-11-15",
+      "nome": "Vigésimo Quinto Domingo após Pentecostes",
+      "leituras": {
+        "primeira_leitura": "Sofonias 1:7-16",
+        "salmo": "Salmo 90:1-12",
+        "epistola": "1 Tessalonicenses 5:1-11",
+        "evangelho": "Mateus 25:14-30"
+      }
+    },
+    {
+      "temporada": "Pentecostes",
+      "cor_liturgica": "Verde",
+      "data": "2026-11-22",
+      "nome": "Último Domingo do Ano da Igreja",
+      "leituras": {
+        "primeira_leitura": "Ezequiel 34:11-16, 20-24",
+        "salmo": "Salmo 95:1-7a",
+        "epistola": "1 Coríntios 15:20-28",
+        "evangelho": "Mateus 25:31-46"
+      }
+    },
+    {
+      "temporada": "Ação de Graças",
+      "data": "2026-11-26",
+      "nome": "Dia de Ação de Graças",
+      "leituras": {
+        "primeira_leitura": "Deuteronômio 8:1-10",
+        "salmo": "Salmo 67",
+        "epistola": "Filipenses 4:6-20 ou 1 Timóteo 2:1-4",
+        "evangelho": "Lucas 17:11-19"
+      }
+    }
+  ],
+  "Serie B": [
+    {
+      "temporada": "Advento",
+      "cor_liturgica": "Azul ou Roxo",
+      "data": "2023-12-03",
+      "nome": "Primeiro Domingo do Advento",
+      "leituras": {
+        "primeira_leitura": "Isaías 64:1-9",
+        "salmo": "Salmo 80:1-7",
+        "epistola": "1 Coríntios 1:3-9",
+        "evangelho": "Marcos 11:1-10 ou Marcos 13:24-37"
+      }
+    },
+    {
+      "temporada": "Advento",
+      "cor_liturgica": "Azul ou Roxo",
+      "data": "2023-12-10",
+      "nome": "Segundo Domingo do Advento",
+      "leituras": {
+        "primeira_leitura": "Isaías 40:1-11",
+        "salmo": "Salmo 85",
+        "epistola": "2 Pedro 3:8-14",
+        "evangelho": "Marcos 1:1-8"
+      }
+    },
+    {
+      "temporada": "Advento",
+      "cor_liturgica": "Azul ou Roxo",
+      "data": "2023-12-17",
+      "nome": "Terceiro Domingo do Advento",
+      "leituras": {
+        "primeira_leitura": "Isaías 61:1-4, 8-11",
+        "salmo": "Salmo 126",
+        "epistola": "1 Tessalonicenses 5:16-24",
+        "evangelho": "João 1:6-8, 19-28"
+      }
+    },
+    {
+      "temporada": "Advento",
+      "cor_liturgica": "Azul ou Roxo",
+      "data": "2023-12-24",
+      "nome": "Quarto Domingo do Advento",
+      "leituras": {
+        "primeira_leitura": "2 Samuel 7:1-11, 16",
+        "salmo": "Salmo 89:1-5 (19-29)",
+        "epistola": "Romanos 16:25-27",
+        "evangelho": "Lucas 1:26-38"
+      }
+    },
+    {
+      "temporada": "Natal",
+      "cor_liturgica": "Branco",
+      "data": "2023-12-24",
+      "nome": "A Natividade de Nosso Senhor (Véspera de Natal)",
+      "leituras": {
+        "primeira_leitura": "Isaías 7:10-14",
+        "salmo": "Salmo 110:1-4",
+        "epistola": "1 João 4:7-16",
+        "evangelho": "Mateus 1:18-25"
+      }
+    },
+    {
+      "temporada": "Natal",
+      "cor_liturgica": "Branco",
+      "data": "2023-12-25",
+      "nome": "A Natividade de Nosso Senhor (Meia-noite de Natal)",
+      "leituras": {
+        "primeira_leitura": "Isaías 9:2-7",
+        "salmo": "Salmo 96",
+        "epistola": "Tito 2:11-14",
+        "evangelho": "Lucas 2:1-14 (15-20)"
+      }
+    },
+    {
+      "temporada": "Natal",
+      "cor_liturgica": "Branco",
+      "data": "2023-12-25",
+      "nome": "A Natividade de Nosso Senhor (Alvorada de Natal)",
+      "leituras": {
+        "primeira_leitura": "Isaías 62:10-12",
+        "salmo": "Salmo 98",
+        "epistola": "Tito 3:4-7",
+        "evangelho": "Lucas 2:(1-14) 15-20"
+      }
+    },
+    {
+      "temporada": "Natal",
+      "cor_liturgica": "Branco",
+      "data": "2023-12-25",
+      "nome": "A Natividade de Nosso Senhor (Dia de Natal)",
+      "leituras": {
+        "primeira_leitura": "Isaías 52:7-10",
+        "salmo": "Salmo 2",
+        "epistola": "Hebreus 1:1-6 (7-12)",
+        "evangelho": "João 1:1-14 (15-18)"
+      }
+    },
+    {
+      "temporada": "Natal",
+      "cor_liturgica": "Branco",
+      "data": "2023-12-31",
+      "nome": "Primeiro Domingo depois do Natal",
+      "leituras": {
+        "primeira_leitura": "Isaías 61:10-62:3",
+        "salmo": "Salmo 111",
+        "epistola": "Gálatas 4:4-7",
+        "evangelho": "Lucas 2:22-40"
+      }
+    },
+    {
+      "temporada": "Natal",
+      "cor_liturgica": "Branco",
+      "data": "2023-12-31",
+      "nome": "Véspera da Circuncisão e Nome de Jesus (Véspera de Ano Novo)",
+      "leituras": {
+        "primeira_leitura": "Isaías 30:(8-14) 15-17",
+        "salmo": "Salmo 90:1-12",
+        "epistola": "Romanos 8:31b-39",
+        "evangelho": "Lucas 12:35-40"
+      }
+    },
+    {
+      "temporada": "A Epifania de Nosso Senhor",
+      "cor_liturgica": "Branco",
+      "data": "2024-01-06",
+      "leituras": {
+        "primeira_leitura": "Isaías 60:1-6",
+        "salmo": "Salmo 72:1-11 (12-15)",
+        "epistola": "Efésios 3:1-12",
+        "evangelho": "Mateus 2:1-12"
+      }
+    },
+    {
+      "temporada": "Epifania",
+      "cor_liturgica": "Branco",
+      "data": "2024-01-07",
+      "nome": "O Batismo de Nosso Senhor",
+      "leituras": {
+        "primeira_leitura": "Gênesis 1:1-5",
+        "salmo": "Salmo 29",
+        "epistola": "Romanos 6:1-11",
+        "evangelho": "Marcos 1:4-11"
+      }
+    },
+    {
+      "temporada": "Epifania",
+      "cor_liturgica": "Verde",
+      "data": "2024-01-14",
+      "nome": "Segundo Domingo depois da Epifania",
+      "leituras": {
+        "primeira_leitura": "1 Samuel 3:1-10 (11-20)",
+        "salmo": "Salmo 139:1-10",
+        "epistola": "1 Coríntios 6:12-20",
+        "evangelho": "João 1:43-51"
+      }
+    },
+    {
+      "temporada": "Epifania",
+      "cor_liturgica": "Verde",
+      "data": "2024-01-21",
+      "nome": "Terceiro Domingo depois da Epifania",
+      "leituras": {
+        "primeira_leitura": "Jonas 3:1-5, 10",
+        "salmo": "Salmo 62",
+        "epistola": "1 Coríntios 7:29-31 (32-35)",
+        "evangelho": "Marcos 1:14-20"
+      }
+    },
+    {
+      "temporada": "Epifania",
+      "cor_liturgica": "Verde",
+      "data": "2024-01-28",
+      "nome": "Quarto Domingo depois da Epifania",
+      "leituras": {
+        "primeira_leitura": "Deuteronômio 18:15-20",
+        "salmo": "Salmo 111",
+        "epistola": "1 Coríntios 8:1-13",
+        "evangelho": "Marcos 1:21-28"
+      }
+    },
+    {
+      "temporada": "Epifania",
+      "cor_liturgica": "Verde",
+      "data": "2024-02-04",
+      "nome": "Quinto Domingo depois da Epifania",
+      "leituras": {
+        "primeira_leitura": "Isaías 40:21-31",
+        "salmo": "Salmo 147:1-11",
+        "epistola": "1 Coríntios 9:16-27",
+        "evangelho": "Marcos 1:29-39"
+      }
+    },
+    {
+      "temporada": "Epifania",
+      "cor_liturgica": "Branco",
+      "data": "2024-02-11",
+      "nome": "A Transfiguração de Nosso Senhor",
+      "leituras": {
+        "primeira_leitura": "2 Reis 2:1-12 ou Êxodo 34:29-35",
+        "salmo": "Salmo 50:1-6",
+        "epistola": "2 Coríntios 3:12-13 (14-18); 4:1-6",
+        "evangelho": "Marcos 9:2-9"
+      }
+    },
+    {
+      "temporada": "Quaresma",
+      "cor_liturgica": "Preto",
+      "data": "2024-02-14",
+      "nome": "Quarta-feira de Cinzas",
+      "leituras": {
+        "primeira_leitura": "Joel 2:12-19",
+        "salmo": "Salmo 51:1-13 (14-19)",
+        "epistola": "2 Coríntios 5:20b-6:10",
+        "evangelho": "Mateus 6:1-6, 16-21"
+      }
+    },
+    {
+      "temporada": "Quaresma",
+      "cor_liturgica": "Roxo",
+      "data": "2024-02-18",
+      "nome": "Primeiro Domingo da Quaresma",
+      "leituras": {
+        "primeira_leitura": "Gênesis 22:1-18",
+        "salmo": "Salmo 25:1-10",
+        "epistola": "Tiago 1:12-18",
+        "evangelho": "Marcos 1:9-15"
+      }
+    },
+    {
+      "temporada": "Quaresma",
+      "cor_liturgica": "Roxo",
+      "data": "2024-02-25",
+      "nome": "Segundo Domingo da Quaresma",
+      "leituras": {
+        "primeira_leitura": "Gênesis 17:1-7, 15-16",
+        "salmo": "Salmo 22:23-31",
+        "epistola": "Romanos 5:1-11",
+        "evangelho": "Marcos 8:27-38"
+      }
+    },
+    {
+      "temporada": "Quaresma",
+      "cor_liturgica": "Roxo",
+      "data": "2024-03-03",
+      "nome": "Terceiro Domingo da Quaresma",
+      "leituras": {
+        "primeira_leitura": "Êxodo 20:1-17",
+        "salmo": "Salmo 19",
+        "epistola": "1 Coríntios 1:18-31",
+        "evangelho": "João 2:13-22 (23-25)"
+      }
+    },
+    {
+      "temporada": "Quaresma",
+      "cor_liturgica": "Roxo",
+      "data": "2024-03-10",
+      "nome": "Quarto Domingo da Quaresma",
+      "leituras": {
+        "primeira_leitura": "Números 21:4-9",
+        "salmo": "Salmo 107:1-9",
+        "epistola": "Efésios 2:1-10",
+        "evangelho": "João 3:14-21"
+      }
+    },
+    {
+      "temporada": "Quaresma",
+      "cor_liturgica": "Roxo",
+      "data": "2024-03-17",
+      "nome": "Quinto Domingo da Quaresma",
+      "leituras": {
+        "primeira_leitura": "Jeremias 31:31-34",
+        "salmo": "Salmo 119:9-16",
+        "epistola": "Hebreus 5:1-10",
+        "evangelho": "Marcos 10:(32-34) 35-45"
+      }
+    },
+    {
+      "temporada": "Semana Santa",
+      "cor_liturgica": "Roxo",
+      "data": "2024-03-24",
+      "nome": "Domingo de Ramos / Domingo da Paixão",
+      "leituras": {
+        "primeira_leitura": "Zacarias 9:9-12",
+        "salmo": "Salmo 118:19-29 ou Salmo 31:9-16",
+        "epistola": "Filipenses 2:5-11",
+        "evangelho": "Marcos 14:1-15:47 ou Marcos 15:1-47 ou João 12:20-43"
+      }
+    },
+    {
+      "temporada": "Semana Santa",
+      "cor_liturgica": "Branco",
+      "data": "2024-03-28",
+      "nome": "Quinta-feira Santa (Maundy)",
+      "leituras": {
+        "primeira_leitura": "Êxodo 24:3-11",
+        "salmo": "Salmo 116:12-19",
+        "epistola": "1 Coríntios 10:16-17",
+        "evangelho": "Marcos 14:12-26"
+      }
+    },
+    {
+      "temporada": "Semana Santa",
+      "cor_liturgica": "Preto",
+      "data": "2024-03-29",
+      "nome": "Sexta-feira Santa",
+      "leituras": {
+        "primeira_leitura": "Isaías 52:13-53:12",
+        "salmo": "Salmo 22 ou Salmo 31",
+        "epistola": "Hebreus 4:14-16; 5:7-9",
+        "evangelho": "João 18:1-19:42 ou João 19:17-30"
+      }
+    },
+    {
+      "temporada": "Páscoa",
+      "cor_liturgica": "Branco",
+      "data": "2024-03-31",
+      "nome": "A Ressurreição de Nosso Senhor (Nascer do Sol da Páscoa)",
+      "leituras": {
+        "primeira_leitura": "Êxodo 15:1-11",
+        "salmo": "Salmo 118:15-29",
+        "epistola": "1 Coríntios 5:6b-8",
+        "evangelho": "João 20:1-18"
+      }
+    },
+    {
+      "temporada": "Páscoa",
+      "cor_liturgica": "Branco",
+      "data": "2024-03-31",
+      "nome": "A Ressurreição de Nosso Senhor (Dia da Páscoa)",
+      "leituras": {
+        "primeira_leitura": "Isaías 25:6-9",
+        "salmo": "Salmo 16",
+        "epistola": "1 Coríntios 15:1-11",
+        "evangelho": "Marcos 16:1-8"
+      }
+    },
+    {
+      "temporada": "Páscoa",
+      "cor_liturgica": "Branco",
+      "data": "2024-04-07",
+      "nome": "Segundo Domingo da Páscoa",
+      "leituras": {
+        "primeira_leitura": "Atos 4:32-35",
+        "salmo": "Salmo 148",
+        "epistola": "1 João 1:1-2:2",
+        "evangelho": "João 20:19-31"
+      }
+    },
+    {
+      "temporada": "Páscoa",
+      "cor_liturgica": "Branco",
+      "data": "2024-04-14",
+      "nome": "Terceiro Domingo da Páscoa",
+      "leituras": {
+        "primeira_leitura": "Atos 3:11-21",
+        "salmo": "Salmo 4",
+        "epistola": "1 João 3:1-7",
+        "evangelho": "Lucas 24:36-49"
+      }
+    },
+    {
+      "temporada": "Páscoa",
+      "cor_liturgica": "Branco",
+      "data": "2024-04-21",
+      "nome": "Quarto Domingo da Páscoa",
+      "leituras": {
+        "primeira_leitura": "Atos 4:1-12",
+        "salmo": "Salmo 23",
+        "epistola": "1 João 3:16-24",
+        "evangelho": "João 10:11-18"
+      }
+    },
+    {
+      "temporada": "Páscoa",
+      "cor_liturgica": "Branco",
+      "data": "2024-04-28",
+      "nome": "Quinto Domingo da Páscoa",
+      "leituras": {
+        "primeira_leitura": "Atos 8:26-40",
+        "salmo": "Salmo 150",
+        "epistola": "1 João 4:1-11 (12-21)",
+        "evangelho": "João 15:1-8"
+      }
+    },
+    {
+      "temporada": "Páscoa",
+      "cor_liturgica": "Branco",
+      "data": "2024-05-05",
+      "nome": "Sexto Domingo da Páscoa",
+      "leituras": {
+        "primeira_leitura": "Atos 10:34-48",
+        "salmo": "Salmo 98",
+        "epistola": "1 João 5:1-8",
+        "evangelho": "João 15:9-17"
+      }
+    },
+    {
+      "temporada": "Páscoa",
+      "cor_liturgica": "Branco",
+      "data": "2024-05-09",
+      "nome": "A Ascensão de Nosso Senhor",
+      "leituras": {
+        "primeira_leitura": "Atos 1:1-11",
+        "salmo": "Salmo 47",
+        "epistola": "Efésios 1:15-23",
+        "evangelho": "Lucas 24:44-53"
+      }
+    },
+    {
+      "temporada": "Páscoa",
+      "cor_liturgica": "Branco",
+      "data": "2024-05-12",
+      "nome": "Sétimo Domingo da Páscoa",
+      "leituras": {
+        "primeira_leitura": "Atos 1:12-26",
+        "salmo": "Salmo 1",
+        "epistola": "1 João 5:9-15",
+        "evangelho": "João 17:11b-19"
+      }
+    },
+    {
+      "temporada": "Pentecostes",
+      "cor_liturgica": "Vermelho",
+      "data": "2024-05-19",
+      "nome": "O Dia de Pentecostes",
+      "leituras": {
+        "primeira_leitura": "Ezequiel 37:1-14",
+        "salmo": "Salmo 139:1-12 (13-16)",
+        "epistola": "Atos 2:1-21",
+        "evangelho": "João 15:26-27; 16:4b-15"
+      }
+    },
+    {
+      "temporada": "Trindade",
+      "cor_liturgica": "Branco",
+      "data": "2024-05-26",
+      "nome": "A Santíssima Trindade",
+      "leituras": {
+        "primeira_leitura": "Isaías 6:1-8",
+        "salmo": "Salmo 29",
+        "epistola": "Atos 2:14a, 22-36",
+        "evangelho": "João 3:1-17"
+      }
+    },
+    {
+      "temporada": "Pentecostes",
+      "cor_liturgica": "Verde",
+      "data": "2024-06-02",
+      "nome": "Segundo Domingo depois de Pentecostes",
+      "leituras": {
+        "primeira_leitura": "Deuteronômio 5:12-15",
+        "salmo": "Salmo 81:1-10",
+        "epistola": "2 Coríntios 4:5-12",
+        "evangelho": "Marcos 2:23-28 (3:1-6)"
+      }
+    },
+    {
+      "temporada": "Pentecostes",
+      "cor_liturgica": "Verde",
+      "data": "2024-06-09",
+      "nome": "Terceiro Domingo depois de Pentecostes",
+      "leituras": {
+        "primeira_leitura": "Gênesis 3:8-15",
+        "salmo": "Salmo 130",
+        "epistola": "2 Coríntios 4:13-5:1",
+        "evangelho": "Marcos 3:20-35"
+      }
+    },
+    {
+      "temporada": "Pentecostes",
+      "cor_liturgica": "Verde",
+      "data": "2024-06-16",
+      "nome": "Quarto Domingo depois de Pentecostes",
+      "leituras": {
+        "primeira_leitura": "Ezequiel 17:22-24",
+        "salmo": "Salmo 1",
+        "epistola": "2 Coríntios 5:1-10 (11-17)",
+        "evangelho": "Marcos 4:26-34"
+      }
+    },
+    {
+      "temporada": "Pentecostes",
+      "cor_liturgica": "Verde",
+      "data": "2024-06-23",
+      "nome": "Quinto Domingo depois de Pentecostes",
+      "leituras": {
+        "primeira_leitura": "Jó 38:1-11",
+        "salmo": "Salmo 124",
+        "epistola": "2 Coríntios 6:1-13",
+        "evangelho": "Marcos 4:35-41"
+      }
+    },
+    {
+      "temporada": "Pentecostes",
+      "cor_liturgica": "Verde",
+      "data": "2024-06-30",
+      "nome": "Sexto Domingo depois de Pentecostes",
+      "leituras": {
+        "primeira_leitura": "Lamentações 3:22-33",
+        "salmo": "Salmo 30",
+        "epistola": "2 Coríntios 8:1-9, 13-15",
+        "evangelho": "Marcos 5:21-43"
+      }
+    },
+    {
+      "temporada": "Pentecostes",
+      "cor_liturgica": "Verde",
+      "data": "2024-07-07",
+      "nome": "Sétimo Domingo depois de Pentecostes",
+      "leituras": {
+        "primeira_leitura": "Ezequiel 2:1-5",
+        "salmo": "Salmo 123",
+        "epistola": "2 Coríntios 12:1-10",
+        "evangelho": "Marcos 6:1-13"
+      }
+    },
+    {
+      "temporada": "Pentecostes",
+      "cor_liturgica": "Verde",
+      "data": "2024-07-14",
+      "nome": "Oitavo Domingo depois de Pentecostes",
+      "leituras": {
+        "primeira_leitura": "Amós 7:7-15",
+        "salmo": "Salmo 85:(1-7) 8-13",
+        "epistola": "Efésios 1:3-14",
+        "evangelho": "Marcos 6:14-29"
+      }
+    },
+    {
+      "temporada": "Pentecostes",
+      "cor_liturgica": "Verde",
+      "data": "2024-07-21",
+      "nome": "Nono Domingo depois de Pentecostes",
+      "leituras": {
+        "primeira_leitura": "Jeremias 23:1-6",
+        "salmo": "Salmo 23",
+        "epistola": "Efésios 2:11-22",
+        "evangelho": "Marcos 6:30-44"
+      }
+    },
+    {
+      "temporada": "Pentecostes",
+      "cor_liturgica": "Verde",
+      "data": "2024-07-28",
+      "nome": "Décimo Domingo depois de Pentecostes",
+      "leituras": {
+        "primeira_leitura": "Gênesis 9:8-17",
+        "salmo": "Salmo 136:1-9",
+        "epistola": "Efésios 3:14-21",
+        "evangelho": "Marcos 6:45-56"
+      }
+    },
+    {
+      "temporada": "Pentecostes",
+      "cor_liturgica": "Verde",
+      "data": "2024-08-04",
+      "nome": "Décimo Primeiro Domingo depois de Pentecostes",
+      "leituras": {
+        "primeira_leitura": "Êxodo 16:2-15",
+        "salmo": "Salmo 145:10-21",
+        "epistola": "Efésios 4:1-16",
+        "evangelho": "João 6:22-35"
+      }
+    },
+    {
+      "temporada": "Pentecostes",
+      "cor_liturgica": "Verde",
+      "data": "2024-08-11",
+      "nome": "Décimo Segundo Domingo depois de Pentecostes",
+      "leituras": {
+        "primeira_leitura": "1 Reis 19:1-8",
+        "salmo": "Salmo 34:1-8",
+        "epistola": "Efésios 4:17-5:2",
+        "evangelho": "João 6:35-51"
+      }
+    },
+    {
+      "temporada": "Pentecostes",
+      "cor_liturgica": "Verde",
+      "data": "2024-08-18",
+      "nome": "Décimo Terceiro Domingo depois de Pentecostes",
+      "leituras": {
+        "primeira_leitura": "Provérbios 9:1-10 ou Josué 24:1-2a, 14-18",
+        "salmo": "Salmo 34:12-22",
+        "epistola": "Efésios 5:6-21",
+        "evangelho": "João 6:51-69"
+      }
+    },
+    {
+      "temporada": "Pentecostes",
+      "cor_liturgica": "Verde",
+      "data": "2024-08-25",
+      "nome": "Décimo Quarto Domingo depois de Pentecostes",
+      "leituras": {
+        "primeira_leitura": "Isaías 29:11-19",
+        "salmo": "Salmo 14",
+        "epistola": "Efésios 5:22-33",
+        "evangelho": "Marcos 7:1-13"
+      }
+    },
+    {
+      "temporada": "Pentecostes",
+      "cor_liturgica": "Verde",
+      "data": "2024-09-01",
+      "nome": "Décimo Quinto Domingo depois de Pentecostes",
+      "leituras": {
+        "primeira_leitura": "Deuteronômio 4:1-2, 6-9",
+        "salmo": "Salmo 119:129-136",
+        "epistola": "Efésios 6:10-20",
+        "evangelho": "Marcos 7:14-23"
+      }
+    },
+    {
+      "temporada": "Pentecostes",
+      "cor_liturgica": "Verde",
+      "data": "2024-09-08",
+      "nome": "Décimo Sexto Domingo depois de Pentecostes",
+      "leituras": {
+        "primeira_leitura": "Isaías 35:4-7a",
+        "salmo": "Salmo 146",
+        "epistola": "Tiago 2:1-10, 14-18",
+        "evangelho": "Marcos 7:(24-30) 31-37"
+      }
+    },
+    {
+      "temporada": "Pentecostes",
+      "cor_liturgica": "Verde",
+      "data": "2024-09-15",
+      "nome": "Décimo Sétimo Domingo depois de Pentecostes",
+      "leituras": {
+        "primeira_leitura": "Isaías 50:4-10",
+        "salmo": "Salmo 116:1-9",
+        "epistola": "Tiago 3:1-12",
+        "evangelho": "Marcos 9:14-29"
+      }
+    },
+    {
+      "temporada": "Pentecostes",
+      "cor_liturgica": "Verde",
+      "data": "2024-09-22",
+      "nome": "Décimo Oitavo Domingo depois de Pentecostes",
+      "leituras": {
+        "primeira_leitura": "Jeremias 11:18-20",
+        "salmo": "Salmo 54",
+        "epistola": "Tiago 3:13-4:10",
+        "evangelho": "Marcos 9:30-37"
+      }
+    },
+    {
+      "temporada": "Pentecostes",
+      "cor_liturgica": "Verde",
+      "data": "2024-09-29",
+      "nome": "São Miguel e Todos os Anjos",
+      "leituras": {
+        "primeira_leitura": "Daniel 10:10-14; 12:1-3",
+        "salmo": "Salmo 91",
+        "epistola": "Apocalipse 12:7-12",
+        "evangelho": "Mateus 18:1-11 ou Lucas 10:17-20"
+      }
+    },
+    {
+      "temporada": "Pentecostes",
+      "cor_liturgica": "Verde",
+      "data": "2024-10-06",
+      "nome": "Vigésimo Domingo depois de Pentecostes",
+      "leituras": {
+        "primeira_leitura": "Gênesis 2:18-25",
+        "salmo": "Salmo 128",
+        "epistola": "Hebreus 2:1-13 (14-18)",
+        "evangelho": "Marcos 10:2-16"
+      }
+    },
+    {
+      "temporada": "Pentecostes",
+      "cor_liturgica": "Verde",
+      "data": "2024-10-13",
+      "nome": "Vigésimo Primeiro Domingo depois de Pentecostes",
+      "leituras": {
+        "primeira_leitura": "Amós 5:6-7, 10-15",
+        "salmo": "Salmo 90:12-17",
+        "epistola": "Hebreus 3:12-19",
+        "evangelho": "Marcos 10:17-22"
+      }
+    },
+    {
+      "temporada": "Pentecostes",
+      "cor_liturgica": "Verde",
+      "data": "2024-10-20",
+      "nome": "Vigésimo Segundo Domingo depois de Pentecostes",
+      "leituras": {
+        "primeira_leitura": "Eclesiastes 5:10-20",
+        "salmo": "Salmo 119:9-16",
+        "epistola": "Hebreus 4:1-13 (14-16)",
+        "evangelho": "Marcos 10:23-31"
+      }
+    },
+    {
+      "temporada": "Reforma",
+      "cor_liturgica": "Vermelho",
+      "data": "2024-10-27",
+      "nome": "Dia da Reforma (observado)",
+      "leituras": {
+        "primeira_leitura": "Apocalipse 14:6-7",
+        "salmo": "Salmo 46",
+        "epistola": "Romanos 3:19-28",
+        "evangelho": "João 8:31-36 ou Mateus 11:12-19"
+      }
+    },
+    {
+      "temporada": "Pentecostes",
+      "cor_liturgica": "Verde",
+      "data": "2024-10-27",
+      "nome": "Vigésimo Terceiro Domingo depois de Pentecostes",
+      "leituras": {
+        "primeira_leitura": "Jeremias 31:7-9",
+        "salmo": "Salmo 126",
+        "epistola": "Hebreus 7:23-28",
+        "evangelho": "Marcos 10:46-52"
+      }
+    },
+    {
+      "temporada": "Dia de Todos os Santos",
+      "cor_liturgica": "Branco",
+      "data": "2024-11-03",
+      "nome": "Dia de Todos os Santos (observado)",
+      "leituras": {
+        "primeira_leitura": "Apocalipse 7:(2-8) 9-17",
+        "salmo": "Salmo 149",
+        "epistola": "1 João 3:1-3",
+        "evangelho": "Mateus 5:1-12"
+      }
+    },
+    {
+      "temporada": "Pentecostes",
+      "cor_liturgica": "Verde",
+      "data": "2024-11-03",
+      "nome": "Vigésimo Quarto Domingo depois de Pentecostes",
+      "leituras": {
+        "primeira_leitura": "Deuteronômio 6:1-9",
+        "salmo": "Salmo 119:1-8",
+        "epistola": "Hebreus 9:11-14 (15-22)",
+        "evangelho": "Marcos 12:28-37"
+      }
+    },
+    {
+      "temporada": "Pentecostes",
+      "cor_liturgica": "Verde",
+      "data": "2024-11-10",
+      "nome": "Vigésimo Quinto Domingo depois de Pentecostes",
+      "leituras": {
+        "primeira_leitura": "1 Reis 17:8-16",
+        "salmo": "Salmo 146",
+        "epistola": "Hebreus 9:24-28",
+        "evangelho": "Marcos 12:38-44"
+      }
+    },
+    {
+      "temporada": "Pentecostes",
+      "cor_liturgica": "Verde",
+      "data": "2024-11-17",
+      "nome": "Vigésimo Sexto Domingo depois de Pentecostes",
+      "leituras": {
+        "primeira_leitura": "Daniel 12:1-3",
+        "salmo": "Salmo 16",
+        "epistola": "Hebreus 10:11-25",
+        "evangelho": "Marcos 13:1-13"
+      }
+    },
+    {
+      "temporada": "Pentecostes",
+      "cor_liturgica": "Verde",
+      "data": "2024-11-24",
+      "nome": "Último Domingo do Ano da Igreja",
+      "leituras": {
+        "primeira_leitura": "Isaías 51:4-6",
+        "salmo": "Salmo 93",
+        "epistola": "Judas 20-25",
+        "evangelho": "Marcos 13:24-37"
+      }
+    },
+    {
+      "temporada": "Ação de Graças",
+      "data": "2024-11-28",
+      "nome": "Dia de Ação de Graças",
+      "leituras": {
+        "primeira_leitura": "Deuteronômio 8:1-10",
+        "salmo": "Salmo 67",
+        "epistola": "Filipenses 4:6-20 ou 1 Timóteo 2:1-4",
+        "evangelho": "Lucas 17:11-19"
+      }
+    }
+  ],
+  "Serie C": [
+    {
+      "temporada": "Advento",
+      "cor_liturgica": "Azul ou Roxo",
+      "data": "2024-12-01",
+      "nome": "Primeiro Domingo do Advento",
+      "leituras": {
+        "primeira_leitura": "Jeremias 33:14-16",
+        "salmo": "Salmo 25:1-10",
+        "epistola": "1 Tessalonicenses 3:9-13",
+        "evangelho": "Lucas 19:28-40 ou Lucas 21:25-36"
+      }
+    },
+    {
+      "temporada": "Advento",
+      "cor_liturgica": "Azul ou Roxo",
+      "data": "2024-12-08",
+      "nome": "Segundo Domingo do Advento",
+      "leituras": {
+        "primeira_leitura": "Malaquias 3:1-7b",
+        "salmo": "Salmo 66:1-12",
+        "epistola": "Filipenses 1:2-11",
+        "evangelho": "Lucas 3:1-14 (15-20)"
+      }
+    },
+    {
+      "temporada": "Advento",
+      "cor_liturgica": "Azul ou Roxo",
+      "data": "2024-12-15",
+      "nome": "Terceiro Domingo do Advento",
+      "leituras": {
+        "primeira_leitura": "Sofonias 3:14-20",
+        "salmo": "Salmo 85",
+        "epistola": "Filipenses 4:4-7",
+        "evangelho": "Lucas 7:18-28 (29-35)"
+      }
+    },
+    {
+      "temporada": "Advento",
+      "cor_liturgica": "Azul ou Roxo",
+      "data": "2024-12-22",
+      "nome": "Quarto Domingo do Advento",
+      "leituras": {
+        "primeira_leitura": "Miqueias 5:2-5a",
+        "salmo": "Salmo 80:1-7",
+        "epistola": "Hebreus 10:5-10",
+        "evangelho": "Lucas 1:39-45 (46-56)"
+      }
+    },
+    {
+      "temporada": "Natal",
+      "cor_liturgica": "Branco",
+      "data": "2024-12-24",
+      "nome": "A Natividade de Nosso Senhor (Véspera de Natal)",
+      "leituras": {
+        "primeira_leitura": "Isaías 7:10-14",
+        "salmo": "Salmo 110:1-4",
+        "epistola": "1 João 4:7-16",
+        "evangelho": "Mateus 1:18-25"
+      }
+    },
+    {
+      "temporada": "Natal",
+      "cor_liturgica": "Branco",
+      "data": "2024-12-25",
+      "nome": "A Natividade de Nosso Senhor (Meia-noite de Natal)",
+      "leituras": {
+        "primeira_leitura": "Isaías 9:2-7",
+        "salmo": "Salmo 96",
+        "epistola": "Tito 2:11-14",
+        "evangelho": "Lucas 2:1-14 (15-20)"
+      }
+    },
+    {
+      "temporada": "Natal",
+      "cor_liturgica": "Branco",
+      "data": "2024-12-25",
+      "nome": "A Natividade de Nosso Senhor (Alvorada de Natal)",
+      "leituras": {
+        "primeira_leitura": "Isaías 62:10-12",
+        "salmo": "Salmo 98",
+        "epistola": "Tito 3:4-7",
+        "evangelho": "Lucas 2:(1-14) 15-20"
+      }
+    },
+    {
+      "temporada": "Natal",
+      "cor_liturgica": "Branco",
+      "data": "2024-12-25",
+      "nome": "A Natividade de Nosso Senhor (Dia de Natal)",
+      "leituras": {
+        "primeira_leitura": "Isaías 52:7-10",
+        "salmo": "Salmo 2",
+        "epistola": "Hebreus 1:1-6 (7-12)",
+        "evangelho": "João 1:1-14 (15-18)"
+      }
+    },
+    {
+      "temporada": "Natal",
+      "cor_liturgica": "Branco",
+      "data": "2024-12-29",
+      "nome": "Primeiro Domingo após o Natal",
+      "leituras": {
+        "primeira_leitura": "Êxodo 13:1-3a, 11-15",
+        "salmo": "Salmo 111",
+        "epistola": "Colossenses 3:12-17",
+        "evangelho": "Lucas 2:22-40"
+      }
+    },
+    {
+      "temporada": "Natal",
+      "cor_liturgica": "Branco",
+      "data": "2024-12-31",
+      "nome": "Véspera da Circuncisão e Nome de Jesus (Véspera de Ano Novo)",
+      "leituras": {
+        "primeira_leitura": "Isaías 30:(8-14) 15-17",
+        "salmo": "Salmo 90:1-12",
+        "epistola": "Romanos 8:31b-39",
+        "evangelho": "Lucas 12:35-40"
+      }
+    },
+    {
+      "temporada": "Natal",
+      "cor_liturgica": "Branco",
+      "data": "2025-01-01",
+      "nome": "Circuncisão e Nome de Jesus (Dia de Ano Novo)",
+      "leituras": {
+        "primeira_leitura": "Números 6:22-27",
+        "salmo": "Salmo 8",
+        "epistola": "Gálatas 3:23-29",
+        "evangelho": "Lucas 2:21"
+      }
+    },
+    {
+      "temporada": "Natal",
+      "cor_liturgica": "Branco",
+      "data": "2025-01-05",
+      "nome": "Segundo Domingo após o Natal",
+      "leituras": {
+        "primeira_leitura": "1 Reis 3:4-15",
+        "salmo": "Salmo 119:97-104",
+        "epistola": "Efésios 1:3-14",
+        "evangelho": "Lucas 2:40-52"
+      }
+    },
+    {
+      "temporada": "Epifania",
+      "cor_liturgica": "Branco",
+      "data": "2025-01-06",
+      "nome": "A Epifania de Nosso Senhor",
+      "leituras": {
+        "primeira_leitura": "Isaías 60:1-6",
+        "salmo": "Salmo 72:1-11 (12-15)",
+        "epistola": "Efésios 3:1-12",
+        "evangelho": "Mateus 2:1-12"
+      }
+    },
+    {
+      "temporada": "Epifania",
+      "cor_liturgica": "Branco",
+      "data": "2025-01-12",
+      "nome": "O Batismo de Nosso Senhor",
+      "leituras": {
+        "primeira_leitura": "Isaías 43:1-7",
+        "salmo": "Salmo 29",
+        "epistola": "Romanos 6:1-11",
+        "evangelho": "Lucas 3:15-22"
+      }
+    },
+    {
+      "temporada": "Epifania",
+      "cor_liturgica": "Verde",
+      "data": "2025-01-19",
+      "nome": "Segundo Domingo após a Epifania",
+      "leituras": {
+        "primeira_leitura": "Isaías 62:1-5",
+        "salmo": "Salmo 128",
+        "epistola": "1 Coríntios 12:1-11",
+        "evangelho": "João 2:1-11"
+      }
+    },
+    {
+      "temporada": "Epifania",
+      "cor_liturgica": "Verde",
+      "data": "2025-01-26",
+      "nome": "Terceiro Domingo após a Epifania",
+      "leituras": {
+        "primeira_leitura": "Neemias 8:1-3, 5-6, 8-10",
+        "salmo": "Salmo 19:(1-6) 7-14",
+        "epistola": "1 Coríntios 12:12-31a",
+        "evangelho": "Lucas 4:16-30"
+      }
+    },
+    {
+      "temporada": "Epifania",
+      "cor_liturgica": "Verde",
+      "data": "2025-02-02",
+      "nome": "A Purificação de Maria e Apresentação de Nosso Senhor",
+      "leituras": {
+        "primeira_leitura": "1 Samuel 1:21-28",
+        "salmo": "Salmo 84",
+        "epistola": "Hebreus 2:14-18",
+        "evangelho": "Lucas 2:22-32 (33-40)"
+      }
+    },
+    {
+      "temporada": "Epifania",
+      "cor_liturgica": "Verde",
+      "data": "2025-02-09",
+      "nome": "Quinto Domingo após a Epifania",
+      "leituras": {
+        "primeira_leitura": "Isaías 6:1-8 (9-13)",
+        "salmo": "Salmo 138",
+        "epistola": "1 Coríntios 14:12b-20",
+        "evangelho": "Lucas 5:1-11"
+      }
+    },
+    {
+      "temporada": "Epifania",
+      "cor_liturgica": "Verde",
+      "data": "2025-02-16",
+      "nome": "Sexto Domingo após a Epifania",
+      "leituras": {
+        "primeira_leitura": "Jeremias 17:5-8",
+        "salmo": "Salmo 1",
+        "epistola": "1 Coríntios 15:(1-11) 12-20",
+        "evangelho": "Lucas 6:17-26"
+      }
+    },
+    {
+      "temporada": "Epifania",
+      "cor_liturgica": "Verde",
+      "data": "2025-02-23",
+      "nome": "Sétimo Domingo após a Epifania",
+      "leituras": {
+        "primeira_leitura": "Gênesis 45:3-15",
+        "salmo": "Salmo 103:1-13",
+        "epistola": "1 Coríntios 15:21-26, 30-42",
+        "evangelho": "Lucas 6:27-38"
+      }
+    },
+    {
+      "temporada": "Epifania",
+      "cor_liturgica": "Branco",
+      "data": "2025-03-02",
+      "nome": "A Transfiguração de Nosso Senhor",
+      "leituras": {
+        "primeira_leitura": "Deuteronômio 34:1-12",
+        "salmo": "Salmo 99",
+        "epistola": "Hebreus 3:1-6",
+        "evangelho": "Lucas 9:28-36"
+      }
+    },
+    {
+      "temporada": "Quaresma",
+      "cor_liturgica": "Preto",
+      "data": "2025-03-05",
+      "nome": "Quarta-feira de Cinzas",
+      "leituras": {
+        "primeira_leitura": "Joel 2:12-19",
+        "salmo": "Salmo 51:1-13 (14-19)",
+        "epistola": "2 Coríntios 5:20b-6:10",
+        "evangelho": "Mateus 6:(1-6) 16-21"
+      }
+    },
+    {
+      "temporada": "Quaresma",
+      "cor_liturgica": "Roxo",
+      "data": "2025-03-09",
+      "nome": "Primeiro Domingo da Quaresma",
+      "leituras": {
+        "primeira_leitura": "Deuteronômio 26:1-11",
+        "salmo": "Salmo 91:1-13",
+        "epistola": "Romanos 10:8b-13",
+        "evangelho": "Lucas 4:1-13"
+      }
+    },
+    {
+      "temporada": "Quaresma",
+      "cor_liturgica": "Roxo",
+      "data": "2025-03-16",
+      "nome": "Segundo Domingo da Quaresma",
+      "leituras": {
+        "primeira_leitura": "Jeremias 26:8-15",
+        "salmo": "Salmo 4",
+        "epistola": "Filipenses 3:17-4:1",
+        "evangelho": "Lucas 13:31-35"
+      }
+    },
+    {
+      "temporada": "Quaresma",
+      "cor_liturgica": "Roxo",
+      "data": "2025-03-23",
+      "nome": "Terceiro Domingo da Quaresma",
+      "leituras": {
+        "primeira_leitura": "Ezequiel 33:7-20",
+        "salmo": "Salmo 85",
+        "epistola": "1 Coríntios 10:1-13",
+        "evangelho": "Lucas 13:1-9"
+      }
+    },
+    {
+      "temporada": "Quaresma",
+      "cor_liturgica": "Roxo",
+      "data": "2025-03-30",
+      "nome": "Quarto Domingo da Quaresma",
+      "leituras": {
+        "primeira_leitura": "Isaías 12:1-6",
+        "salmo": "Salmo 32",
+        "epistola": "2 Coríntios 5:16-21",
+        "evangelho": "Lucas 15:1-3, 11-32"
+      }
+    },
+    {
+      "temporada": "Quaresma",
+      "cor_liturgica": "Roxo",
+      "data": "2025-04-06",
+      "nome": "Quinto Domingo da Quaresma",
+      "leituras": {
+        "primeira_leitura": "Isaías 43:16-21",
+        "salmo": "Salmo 126",
+        "epistola": "Filipenses 3:(4b-7) 8-14",
+        "evangelho": "Lucas 20:9-20"
+      }
+    },
+    {
+      "temporada": "Semana Santa",
+      "cor_liturgica": "Roxo",
+      "data": "2025-04-13",
+      "nome": "Domingo de Ramos (Palmarum)",
+      "leituras": {
+        "primeira_leitura": "Deuteronômio 32:36-39",
+        "salmo": "Salmo 118:19-29 ou Salmo 31:9-16",
+        "epistola": "Filipenses 2:5-11",
+        "evangelho": "João 12:12-19 (Procissão), Lucas 22:1-23:56 ou Lucas 23:1-56 ou João 12:20-43"
+      }
+    },
+    {
+      "temporada": "Semana Santa",
+      "cor_liturgica": "Branco",
+      "data": "2025-04-17",
+      "nome": "Quinta-feira Santa (Maundy)",
+      "leituras": {
+        "primeira_leitura": "Jeremias 31:31-34 ou Êxodo 12:1-14",
+        "salmo": "Salmo 116:12-19",
+        "epistola": "Hebreus 10:15-25 ou 1 Coríntios 11:23-32",
+        "evangelho": "Lucas 22:7-20 ou João 13:1-17, 31b-35"
+      }
+    },
+    {
+      "temporada": "Semana Santa",
+      "cor_liturgica": "Preto",
+      "data": "2025-04-18",
+      "nome": "Sexta-feira Santa",
+      "leituras": {
+        "primeira_leitura": "Isaías 52:13-53:12",
+        "salmo": "Salmo 22 ou Salmo 31",
+        "epistola": "Hebreus 4:14-16; 5:7-9",
+        "evangelho": "João 18:1-19:42 ou João 19:17-30"
+      }
+    },
+    {
+      "temporada": "Semana Santa",
+      "cor_liturgica": "Preto",
+      "data": "2025-04-19",
+      "nome": "Sabado de Aleluia",
+      "leituras": {
+        "primeira_leitura": "Deuteronômio 6:1-24",
+        "salmo": "Salmo 16",
+        "epistola": "1 Pedro 4:1-8",
+        "evangelho": "Mateus 27:57-66"
+      }
+    },
+    {
+      "temporada": "Páscoa",
+      "cor_liturgica": "Branco",
+      "data": "2025-04-20",
+      "nome": "A Ressurreição de Nosso Senhor (Nascer do Sol)",
+      "leituras": {
+        "primeira_leitura": "Jó 19:23-27",
+        "salmo": "Salmo 118:15-29",
+        "epistola": "1 Coríntios 15:51-57",
+        "evangelho": "João 20:1-18"
+      }
+    },
+    {
+      "temporada": "Páscoa",
+      "cor_liturgica": "Branco",
+      "data": "2025-04-20",
+      "nome": "A Ressurreição de Nosso Senhor",
+      "leituras": {
+        "primeira_leitura": "Isaías 65:17-25",
+        "salmo": "Salmo 16",
+        "epistola": "1 Coríntios 15:19-26",
+        "evangelho": "Lucas 24:1-12"
+      }
+    },
+    {
+      "temporada": "Páscoa",
+      "cor_liturgica": "Branco",
+      "data": "2025-04-27",
+      "nome": "Segundo Domingo da Páscoa",
+      "leituras": {
+        "primeira_leitura": "Atos 5:12-20 (21-32)",
+        "salmo": "Salmo 148",
+        "epistola": "Apocalipse 1:4-18",
+        "evangelho": "João 20:19-31"
+      }
+    },
+    {
+      "temporada": "Páscoa",
+      "cor_liturgica": "Branco",
+      "data": "2025-05-04",
+      "nome": "Terceiro Domingo da Páscoa",
+      "leituras": {
+        "primeira_leitura": "Atos 9:1-22",
+        "salmo": "Salmo 30",
+        "epistola": "Apocalipse 5:(1-7) 8-14",
+        "evangelho": "João 21:1-14 (15-19)"
+      }
+    },
+    {
+      "temporada": "Páscoa",
+      "cor_liturgica": "Branco",
+      "data": "2025-05-11",
+      "nome": "Quarto Domingo da Páscoa",
+      "leituras": {
+        "primeira_leitura": "Atos 20:17-35",
+        "salmo": "Salmo 23",
+        "epistola": "Apocalipse 7:9-17",
+        "evangelho": "João 10:22-33"
+      }
+    },
+    {
+      "temporada": "Páscoa",
+      "cor_liturgica": "Branco",
+      "data": "2025-05-18",
+      "nome": "Quinto Domingo da Páscoa",
+      "leituras": {
+        "primeira_leitura": "Atos 11:1-18",
+        "salmo": "Salmo 148",
+        "epistola": "Apocalipse 21:1-7",
+        "evangelho": "João 16:12-22 ou João 13:31-35"
+      }
+    },
+    {
+      "temporada": "Páscoa",
+      "cor_liturgica": "Branco",
+      "data": "2025-05-25",
+      "nome": "Sexto Domingo da Páscoa",
+      "leituras": {
+        "primeira_leitura": "Atos 16:9-15",
+        "salmo": "Salmo 67",
+        "epistola": "Apocalipse 21:9-14, 21-27",
+        "evangelho": "João 16:23-33 ou João 5:1-9"
+      }
+    },
+    {
+      "temporada": "Páscoa",
+      "cor_liturgica": "Branco",
+      "data": "2025-05-29",
+      "nome": "A Ascensão de Nosso Senhor",
+      "leituras": {
+        "primeira_leitura": "Atos 1:1-11",
+        "salmo": "Salmo 47",
+        "epistola": "Efésios 1:15-23",
+        "evangelho": "Lucas 24:44-53"
+      }
+    },
+    {
+      "temporada": "Páscoa",
+      "cor_liturgica": "Branco",
+      "data": "2025-06-01",
+      "nome": "Sétimo Domingo da Páscoa",
+      "leituras": {
+        "primeira_leitura": "Atos 1:12-26",
+        "salmo": "Salmo 133",
+        "epistola": "Apocalipse 22:1-6 (7-11) 12-20",
+        "evangelho": "João 17:20-26"
+      }
+    },
+    {
+      "temporada": "Pentecostes",
+      "cor_liturgica": "Vermelho",
+      "data": "2025-06-08",
+      "nome": "O Dia de Pentecostes",
+      "leituras": {
+        "primeira_leitura": "Gênesis 11:1-9",
+        "salmo": "Salmo 143",
+        "epistola": "Atos 2:1-21",
+        "evangelho": "João 14:23-31"
+      }
+    },
+    {
+      "temporada": "Trindade",
+      "cor_liturgica": "Branco",
+      "data": "2025-06-15",
+      "nome": "A Santíssima Trindade",
+      "leituras": {
+        "primeira_leitura": "Provérbios 8:1-4, 22-31",
+        "salmo": "Salmo 8",
+        "epistola": "Atos 2:14a, 22-36",
+        "evangelho": "João 8:48-59"
+      }
+    },
+    {
+      "temporada": "Pentecostes",
+      "cor_liturgica": "Verde",
+      "data": "2025-06-22",
+      "nome": "Segundo Domingo após Pentecostes",
+      "leituras": {
+        "primeira_leitura": "Isaías 65:1-9",
+        "salmo": "Salmo 3",
+        "epistola": "Gálatas 3:23-4:7",
+        "evangelho": "Lucas 8:26-39"
+      }
+    },
+    {
+      "temporada": "Pentecostes",
+      "cor_liturgica": "Verde",
+      "data": "2025-06-29",
+      "nome": "Terceiro Domingo após Pentecostes",
+      "leituras": {
+        "primeira_leitura": "1 Reis 19:9b-21",
+        "salmo": "Salmo 16",
+        "epistola": "Gálatas 5:1, 13-25",
+        "evangelho": "Lucas 9:51-62"
+      }
+    },
+    {
+      "temporada": "Pentecostes",
+      "cor_liturgica": "Verde",
+      "data": "2025-07-06",
+      "nome": "Quarto Domingo após Pentecostes",
+      "leituras": {
+        "primeira_leitura": "Isaías 66:10-14",
+        "salmo": "Salmo 66:1-7",
+        "epistola": "Gálatas 6:1-10, 14-18",
+        "evangelho": "Lucas 10:1-20"
+      }
+    },
+    {
+      "temporada": "Pentecostes",
+      "cor_liturgica": "Verde",
+      "data": "2025-07-13",
+      "nome": "Quinto Domingo após Pentecostes",
+      "leituras": {
+        "primeira_leitura": "Levítico (18:1-5) 19:9-18",
+        "salmo": "Salmo 41",
+        "epistola": "Colossenses 1:1-14",
+        "evangelho": "Lucas 10:25-37"
+      }
+    },
+    {
+      "temporada": "Pentecostes",
+      "cor_liturgica": "Verde",
+      "data": "2025-07-20",
+      "nome": "Sexto Domingo após Pentecostes",
+      "leituras": {
+        "primeira_leitura": "Gênesis 18:1-10a (10b-14)",
+        "salmo": "Salmo 27:(1-6) 7-14",
+        "epistola": "Colossenses 1:21-29",
+        "evangelho": "Lucas 10:38-42"
+      }
+    },
+    {
+      "temporada": "Pentecostes",
+      "cor_liturgica": "Verde",
+      "data": "2025-07-27",
+      "nome": "Sétimo Domingo após Pentecostes",
+      "leituras": {
+        "primeira_leitura": "Gênesis 18:(17-19) 20-33",
+        "salmo": "Salmo 138",
+        "epistola": "Colossenses 2:6-15 (16-19)",
+        "evangelho": "Lucas 11:1-13"
+      }
+    },
+    {
+      "temporada": "Pentecostes",
+      "cor_liturgica": "Verde",
+      "data": "2025-08-03",
+      "nome": "Oitavo Domingo após Pentecostes",
+      "leituras": {
+        "primeira_leitura": "Eclesiastes 1:2, 12-14; 2:18-26",
+        "salmo": "Salmo 100",
+        "epistola": "Colossenses 3:1-11",
+        "evangelho": "Lucas 12:13-21"
+      }
+    },
+    {
+      "temporada": "Pentecostes",
+      "cor_liturgica": "Verde",
+      "data": "2025-08-10",
+      "nome": "Nono Domingo após Pentecostes",
+      "leituras": {
+        "primeira_leitura": "Gênesis 15:1-6",
+        "salmo": "Salmo 33:12-22",
+        "epistola": "Hebreus 11:1-16",
+        "evangelho": "Lucas 12:22-34 (35-40)"
+      }
+    },
+    {
+      "temporada": "Pentecostes",
+      "cor_liturgica": "Verde",
+      "data": "2025-08-17",
+      "nome": "Décimo Domingo após Pentecostes",
+      "leituras": {
+        "primeira_leitura": "Jeremias 23:16-29",
+        "salmo": "Salmo 119:81-88",
+        "epistola": "Hebreus 11:17-31 (32-40); 12:1-3",
+        "evangelho": "Lucas 12:49-53 (54-56)"
+      }
+    },
+    {
+      "temporada": "Pentecostes",
+      "cor_liturgica": "Verde",
+      "data": "2025-08-24",
+      "nome": "Décimo Primeiro Domingo após Pentecostes",
+      "leituras": {
+        "primeira_leitura": "Isaías 66:18-23",
+        "salmo": "Salmo 50:1-15",
+        "epistola": "Hebreus 12:4-24 (25-29)",
+        "evangelho": "Lucas 13:22-30"
+      }
+    },
+    {
+      "temporada": "Pentecostes",
+      "cor_liturgica": "Verde",
+      "data": "2025-08-31",
+      "nome": "Décimo Segundo Domingo após Pentecostes",
+      "leituras": {
+        "primeira_leitura": "Provérbios 25:2-10",
+        "salmo": "Salmo 131",
+        "epistola": "Hebreus 13:1-17",
+        "evangelho": "Lucas 14:1-14"
+      }
+    },
+    {
+      "temporada": "Pentecostes",
+      "cor_liturgica": "Verde",
+      "data": "2025-09-07",
+      "nome": "Décimo Terceiro Domingo após Pentecostes",
+      "leituras": {
+        "primeira_leitura": "Deuteronômio 30:15-20",
+        "salmo": "Salmo 1",
+        "epistola": "Filemom 1-21",
+        "evangelho": "Lucas 14:25-35"
+      }
+    },
+    {
+      "temporada": "Pentecostes",
+      "cor_liturgica": "Verde",
+      "data": "2025-09-14",
+      "nome": "Décimo Quarto Domingo após Pentecostes",
+      "leituras": {
+        "primeira_leitura": "Ezequiel 34:11-24",
+        "salmo": "Salmo 119:169-176",
+        "epistola": "1 Timóteo 1:(5-11) 12-17",
+        "evangelho": "Lucas 15:1-10"
+      }
+    },
+    {
+      "temporada": "Pentecostes",
+      "cor_liturgica": "Verde",
+      "data": "2025-09-21",
+      "nome": "Décimo Quinto Domingo após Pentecostes",
+      "leituras": {
+        "primeira_leitura": "Amós 8:4-7",
+        "salmo": "Salmo 113",
+        "epistola": "1 Timóteo 2:1-15",
+        "evangelho": "Lucas 16:1-15"
+      }
+    },
+    {
+      "temporada": "Pentecostes",
+      "cor_liturgica": "Verde",
+      "data": "2025-09-28",
+      "nome": "Décimo Sexto Domingo após Pentecostes",
+      "leituras": {
+        "primeira_leitura": "Amós 6:1-7",
+        "salmo": "Salmo 146",
+        "epistola": "1 Timóteo 3:1-13 ou 1 Timóteo 6:6-19",
+        "evangelho": "Lucas 16:19-31"
+      }
+    },
+    {
+      "temporada": "Pentecostes",
+      "cor_liturgica": "Verde",
+      "data": "2025-10-05",
+      "nome": "Décimo Sétimo Domingo após Pentecostes",
+      "leituras": {
+        "primeira_leitura": "Habacuque 1:1-4; 2:1-4",
+        "salmo": "Salmo 62",
+        "epistola": "2 Timóteo 1:1-14",
+        "evangelho": "Lucas 17:1-10"
+      }
+    },
+    {
+      "temporada": "Pentecostes",
+      "cor_liturgica": "Verde",
+      "data": "2025-10-12",
+      "nome": "Décimo Oitavo Domingo após Pentecostes",
+      "leituras": {
+        "primeira_leitura": "Rute 1:1-19a",
+        "salmo": "Salmo 111",
+        "epistola": "2 Timóteo 2:1-13",
+        "evangelho": "Lucas 17:11-19"
+      }
+    },
+    {
+      "temporada": "Pentecostes",
+      "cor_liturgica": "Verde",
+      "data": "2025-10-19",
+      "nome": "Décimo Nono Domingo após Pentecostes",
+      "leituras": {
+        "primeira_leitura": "Gênesis 32:22-30",
+        "salmo": "Salmo 121",
+        "epistola": "2 Timóteo 3:14-4:5",
+        "evangelho": "Lucas 18:1-8"
+      }
+    },
+    {
+      "temporada": "Reforma",
+      "cor_liturgica": "Vermelho",
+      "data": "2025-10-26",
+      "nome": "Dia da Reforma (observado)",
+      "leituras": {
+        "primeira_leitura": "Apocalipse 14:6-7",
+        "salmo": "Salmo 46",
+        "epistola": "Romanos 3:19-28",
+        "evangelho": "Mateus 11:12-19 ou João 8:31-36"
+      }
+    },
+    {
+      "temporada": "Dia de Todos os Santos",
+      "cor_liturgica": "Branco",
+      "data": "2025-11-02",
+      "nome": "Dia de Todos os Santos (observado)",
+      "leituras": {
+        "primeira_leitura": "Apocalipse 7:(2-8) 9-17",
+        "salmo": "Salmo 149",
+        "epistola": "1 João 3:1-3",
+        "evangelho": "Mateus 5:1-12"
+      }
+    },
+    {
+      "temporada": "Pentecostes",
+      "cor_liturgica": "Verde",
+      "data": "2025-11-09",
+      "nome": "Vigésimo Segundo Domingo após Pentecostes",
+      "leituras": {
+        "primeira_leitura": "Êxodo 3:1-15",
+        "salmo": "Salmo 148",
+        "epistola": "2 Tessalonicenses 2:1-8, 13-17",
+        "evangelho": "Lucas 20:27-40"
+      }
+    },
+    {
+      "temporada": "Pentecostes",
+      "cor_liturgica": "Verde",
+      "data": "2025-11-16",
+      "nome": "Vigésimo Terceiro Domingo após Pentecostes",
+      "leituras": {
+        "primeira_leitura": "Malaquias 4:1-6",
+        "salmo": "Salmo 98",
+        "epistola": "2 Tessalonicenses 3:(1-5) 6-13",
+        "evangelho": "Lucas 21:5-28 (29-36)"
+      }
+    },
+    {
+      "temporada": "Pentecostes",
+      "cor_liturgica": "Verde",
+      "data": "2025-11-23",
+      "nome": "Último Domingo do Ano da Igreja",
+      "leituras": {
+        "primeira_leitura": "Malaquias 3:13-18",
+        "salmo": "Salmo 46",
+        "epistola": "Colossenses 1:13-20",
+        "evangelho": "Lucas 23:27-43"
+      }
+    },
+    {
+      "temporada": "Ação de Graças",
+      "data": "2025-11-27",
+      "nome": "Dia de Ação de Graças",
+      "leituras": {
+        "primeira_leitura": "Deuteronômio 8:1-10",
+        "salmo": "Salmo 67",
+        "epistola": "Filipenses 4:6-20 ou 1 Timóteo 2:1-4",
+        "evangelho": "Lucas 17:11-19"
+      }
+    }
+  ]
+}

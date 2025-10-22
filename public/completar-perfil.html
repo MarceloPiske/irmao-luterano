@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Complete seu Perfil - Irmão Luterano</title>
+    <link rel="stylesheet" href="root.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            background-color: var(--bg-secondary);
+        }
+        .completion-container {
+            max-width: 450px;
+            width: 100%;
+            padding: 3rem;
+            background-color: var(--bg-color);
+            border-radius: 12px;
+            text-align: center;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+        }
+        .completion-container h1 {
+            font-size: 1.8rem;
+            margin-bottom: 0.5rem;
+        }
+        .completion-container p {
+            color: var(--text-light);
+            margin-bottom: 2rem;
+        }
+        #completion-form .form-group {
+            text-align: left;
+        }
+        .loading-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: var(--bg-color);
+            z-index: 9999;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 1rem;
+        }
+    </style>
+</head>
+<body>
+    <div id="loading-auth" class="loading-overlay">
+        <div class="loading-spinner"></div>
+        <p>Verificando autenticação...</p>
+    </div>
+
+    <div class="completion-container" style="display: none;">
+        <h1>Quase lá!</h1>
+        <p>Para criar um ambiente de diálogo aberto, gostaríamos de saber um pouco mais sobre você.</p>
+        <form id="completion-form">
+            <div class="form-group">
+                <label for="denomination-select">Qual a sua denominação?</label>
+                <select id="denomination-select" required>
+                    <option value="" disabled selected>Selecione uma opção</option>
+                    <option value="luterana">Luterana</option>
+                    <option value="anglicana">Anglicana</option>
+                    <option value="presbiteriana">Presbiteriana</option>
+                    <option value="batista">Batista</option>
+                    <option value="metodista">Metodista</option>
+                    <option value="pentecostal">Pentecostal</option>
+                    <option value="outra">Outra</option>
+                    <option value="prefiro-nao-informar">Prefiro não informar</option>
+                </select>
+            </div>
+            <div class="form-error" id="completion-error"></div>
+            <button type="submit" class="btn-primary" style="width: 100%; margin-top: 1rem;">Concluir Cadastro</button>
+        </form>
+    </div>
+
+    <script type="module" src="features/auth/completar-perfil.js"></script>
+</body>
+</html>
+
