@@ -1,5 +1,5 @@
 import { initializeAuth } from './core/auth.js';
-import { getLiturgicalSeason } from './core/liturgia.js';
+import { getLiturgicalDataForToday } from './core/liturgia.js';
 
 // Mobile menu toggle
 const menuToggle = document.querySelector('.menu-toggle');
